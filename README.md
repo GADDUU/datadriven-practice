@@ -279,7 +279,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Email Census](./practice/sql/email-census) | SQL | Easy | 2026-11-01 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Easy | 2026-11-01 |
 | [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Easy | 2026-11-01 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-11-01 |
+| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-01 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-11-01 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Medium | 2026-11-01 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Medium | 2026-11-01 |
