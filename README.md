@@ -657,7 +657,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Active Campaigns](./practice/sql/active-campaigns) | SQL | Easy | 2026-09-29 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-29 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-09-28 |
-| [The Budget Line](./practice/sql/the-budget-line) | SQL | Easy | 2026-09-27 |
+| [The Budget Line](./practice/sql/the-budget-line) | SQL | Medium | 2026-09-27 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-27 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-09-27 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Easy | 2026-09-26 |
