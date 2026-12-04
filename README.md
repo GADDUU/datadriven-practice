@@ -356,7 +356,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Medium | 2026-10-23 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-10-23 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Easy | 2026-10-23 |
-| [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Hard | 2026-10-23 |
+| [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Easy | 2026-10-23 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Hard | 2026-10-23 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Easy | 2026-10-23 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-10-23 |
