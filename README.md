@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-12-04 |
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Easy | 2026-11-27 |
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Medium | 2026-11-26 |
