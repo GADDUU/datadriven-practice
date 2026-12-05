@@ -334,7 +334,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Green Light](./practice/sql/the-green-light) | SQL | Easy | 2026-10-26 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Easy | 2026-10-26 |
 | [Unreviewed Models](./practice/sql/unreviewed-models) | SQL | Easy | 2026-10-26 |
-| [Service Scorecard](./practice/sql/service-scorecard) | SQL | Medium | 2026-10-26 |
+| [Service Scorecard](./practice/sql/service-scorecard) | SQL | Hard | 2026-10-26 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Easy | 2026-10-26 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Easy | 2026-10-26 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Easy | 2026-10-25 |
