@@ -370,7 +370,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Medium | 2026-10-23 |
 | [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Easy | 2026-10-23 |
 | [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Easy | 2026-10-23 |
-| [Turned Away](./practice/sql/turned-away) | SQL | Easy | 2026-10-23 |
+| [Turned Away](./practice/sql/turned-away) | SQL | Medium | 2026-10-23 |
 | [Filtered User Roster](./practice/sql/filtered-user-roster) | SQL | Easy | 2026-10-23 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Medium | 2026-10-23 |
 | [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Medium | 2026-10-23 |
