@@ -623,7 +623,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-10-01 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-01 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-10-01 |
-| [Ghost Products](./practice/sql/ghost-products) | SQL | Medium | 2026-10-01 |
+| [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-01 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-10-01 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-01 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-01 |
