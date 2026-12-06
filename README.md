@@ -618,7 +618,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-01 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-10-01 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-10-01 |
-| [Profit Tiers](./practice/sql/profit-tiers) | SQL | Medium | 2026-10-01 |
+| [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-10-01 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-01 |
 | [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-10-01 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-01 |
