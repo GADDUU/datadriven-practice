@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-11-09 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-11-09 |
-| [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Medium | 2026-11-08 |
+| [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-11-08 |
 | [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-11-08 |
 | [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-11-08 |
 | [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-11-08 |
