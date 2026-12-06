@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Easy | 2026-11-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-11-11 |
-| [Still Climbing](./practice/sql/still-climbing) | SQL | Easy | 2026-11-11 |
+| [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-11-11 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-11-11 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-11-11 |
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-11-11 |
