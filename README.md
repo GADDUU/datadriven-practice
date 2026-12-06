@@ -538,7 +538,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-10-14 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Easy | 2026-10-14 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Medium | 2026-10-14 |
-| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Easy | 2026-10-14 |
+| [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-10-13 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
