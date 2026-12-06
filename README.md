@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-11-13 |
 | [Users Outperforming Control](./practice/sql/users-outperforming-control) | SQL | Medium | 2026-11-13 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Medium | 2026-11-13 |
-| [When It Rains](./practice/sql/when-it-rains) | SQL | Medium | 2026-11-13 |
+| [When It Rains](./practice/sql/when-it-rains) | SQL | Hard | 2026-11-13 |
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-11-13 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-11-13 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Hard | 2026-11-13 |
