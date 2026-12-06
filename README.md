@@ -637,7 +637,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-09-30 |
 | [Break Through](./practice/sql/break-through) | SQL | Medium | 2026-09-30 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Easy | 2026-09-30 |
-| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Easy | 2026-09-30 |
+| [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-30 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-09-30 |
 | [Metric Range by Department](./practice/sql/metric-range-by-department) | SQL | Hard | 2026-09-30 |
 | [Successful Production Deploys](./practice/sql/successful-production-deploys) | SQL | Hard | 2026-09-30 |
