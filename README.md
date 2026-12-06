@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-11-13 |
 | [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-11-13 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Medium | 2026-11-13 |
-| [The Weak Link](./practice/sql/the-weak-link) | SQL | Medium | 2026-11-13 |
+| [The Weak Link](./practice/sql/the-weak-link) | SQL | Hard | 2026-11-13 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-11-13 |
 | [Hottest Regions by CPU](./practice/sql/hottest-regions-by-cpu) | SQL | Hard | 2026-11-12 |
 | [Did We Actually Make Money?](./practice/sql/did-we-actually-make-money) | SQL | Medium | 2026-11-12 |
