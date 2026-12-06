@@ -310,7 +310,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-10-29 |
 | [First Contact](./practice/sql/first-contact) | SQL | Medium | 2026-10-28 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-28 |
-| [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Medium | 2026-10-28 |
+| [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-10-28 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-10-28 |
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-10-28 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-10-28 |
