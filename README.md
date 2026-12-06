@@ -606,7 +606,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-10-01 |
 | [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-10-01 |
 | [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-10-01 |
-| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Medium | 2026-10-01 |
+| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-10-01 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-01 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-01 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-10-01 |
