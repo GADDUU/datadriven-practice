@@ -588,7 +588,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Easy | 2026-10-02 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Easy | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Easy | 2026-10-02 |
-| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Easy | 2026-10-02 |
+| [High-Value Electronics](./practice/sql/high-value-electronics) | SQL | Hard | 2026-10-02 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-10-02 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-10-02 |
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
