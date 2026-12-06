@@ -187,7 +187,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Easy | 2026-11-06 |
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-11-06 |
-| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Hard | 2026-11-06 |
+| [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-11-06 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-06 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-11-06 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-11-06 |
