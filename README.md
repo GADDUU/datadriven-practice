@@ -496,7 +496,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-18 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Medium | 2026-10-18 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Medium | 2026-10-17 |
-| [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Medium | 2026-10-17 |
+| [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-10-17 |
 | [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-17 |
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-10-17 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Easy | 2026-10-17 |
