@@ -342,7 +342,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Easy | 2026-10-25 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Easy | 2026-10-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Easy | 2026-10-25 |
-| [Full Funnel](./practice/sql/full-funnel) | SQL | Hard | 2026-10-25 |
+| [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-10-25 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-25 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-25 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-10-25 |
