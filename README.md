@@ -472,7 +472,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-10-19 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Medium | 2026-10-19 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Easy | 2026-10-19 |
-| [The Switchboard](./practice/sql/the-switchboard) | SQL | Medium | 2026-10-19 |
+| [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-19 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-19 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-10-19 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-10-19 |
