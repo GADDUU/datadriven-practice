@@ -273,7 +273,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-11-01 |
 | [Many Eyes](./practice/sql/many-eyes) | SQL | Medium | 2026-11-01 |
 | [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-11-01 |
-| [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Medium | 2026-11-01 |
+| [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-11-01 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-11-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-01 |
 | [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-11-01 |
