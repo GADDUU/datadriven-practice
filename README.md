@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-11-19 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-11-19 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Medium | 2026-11-19 |
-| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Medium | 2026-11-19 |
+| [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-19 |
 | [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-11-15 |
