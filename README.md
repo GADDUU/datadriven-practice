@@ -355,7 +355,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-10-23 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Medium | 2026-10-23 |
 | [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Medium | 2026-10-23 |
-| [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Medium | 2026-10-23 |
+| [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-10-23 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-10-23 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-10-23 |
 | [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Medium | 2026-10-23 |
