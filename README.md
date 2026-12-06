@@ -536,7 +536,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Easy | 2026-10-14 |
 | [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Easy | 2026-10-14 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Easy | 2026-10-14 |
-| [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Easy | 2026-10-14 |
+| [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-14 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-10-13 |
