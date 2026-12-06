@@ -387,7 +387,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Easy | 2026-10-22 |
 | [Every Door They Opened](./practice/sql/every-door-they-opened) | SQL | Easy | 2026-10-22 |
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-10-22 |
-| [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-10-22 |
+| [Device Mix](./practice/sql/device-mix) | SQL | Medium | 2026-10-22 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-10-22 |
 | [Frequent Message Senders](./practice/sql/frequent-message-senders) | SQL | Easy | 2026-10-22 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-10-22 |
