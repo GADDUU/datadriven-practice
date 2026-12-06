@@ -349,7 +349,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Left on Read](./practice/sql/left-on-read) | SQL | Medium | 2026-10-25 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Medium | 2026-10-25 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Medium | 2026-10-23 |
-| [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Medium | 2026-10-23 |
+| [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-10-23 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-10-23 |
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-10-23 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Easy | 2026-10-23 |
