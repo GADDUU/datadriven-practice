@@ -514,7 +514,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-10-17 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-10-17 |
 | [Node Summary Per Region](./practice/sql/node-summary-per-region) | SQL | Easy | 2026-10-17 |
-| [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Easy | 2026-10-17 |
+| [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-10-17 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-17 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
