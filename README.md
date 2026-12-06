@@ -374,7 +374,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Turned Away](./practice/sql/turned-away) | SQL | Medium | 2026-10-23 |
 | [Filtered User Roster](./practice/sql/filtered-user-roster) | SQL | Easy | 2026-10-23 |
 | [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Medium | 2026-10-23 |
-| [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Medium | 2026-10-23 |
+| [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Easy | 2026-10-23 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-10-23 |
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-10-23 |
 | [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
