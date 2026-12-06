@@ -154,7 +154,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-07 |
 | [Content Page Spreads](./practice/sql/content-page-spreads) | SQL | Hard | 2026-11-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Easy | 2026-11-07 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Easy | 2026-11-07 |
+| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-07 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-07 |
 | [Metric Range Per Group](./practice/sql/metric-range-per-group) | SQL | Easy | 2026-11-07 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-07 |
