@@ -490,7 +490,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Long Messages](./practice/sql/long-messages) | SQL | Medium | 2026-10-18 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Easy | 2026-10-18 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-10-18 |
-| [Echo Chamber](./practice/sql/echo-chamber) | SQL | Medium | 2026-10-18 |
+| [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-10-18 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-18 |
 | [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-10-18 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-18 |
