@@ -220,7 +220,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-05 |
 | [Cart Sizes](./practice/sql/cart-sizes) | SQL | Easy | 2026-11-05 |
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
-| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Medium | 2026-11-05 |
+| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-11-05 |
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-11-05 |
 | [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-11-05 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-05 |
