@@ -134,7 +134,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-11-09 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-11-09 |
-| [Platform Check](./practice/sql/platform-check) | SQL | Easy | 2026-11-09 |
+| [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-11-09 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-11-09 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-11-09 |
