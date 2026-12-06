@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-11-11 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-11-11 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-11 |
-| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Medium | 2026-11-11 |
+| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-11-11 |
 | [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-11-11 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-11-11 |
 | [Pod CPU to Memory Ratio](./practice/sql/pod-cpu-to-memory-ratio) | SQL | Easy | 2026-11-11 |
