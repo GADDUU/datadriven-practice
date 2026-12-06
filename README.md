@@ -520,7 +520,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Medium | 2026-10-16 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-16 |
-| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Medium | 2026-10-16 |
+| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-10-16 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-10-16 |
 | [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-10-16 |
 | [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-10-16 |
