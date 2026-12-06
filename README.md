@@ -546,7 +546,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-10-10 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-10-09 |
+| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-10-09 |
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-10-09 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-08 |
 | [Services at Median Uptime](./practice/sql/services-at-median-uptime) | SQL | Hard | 2026-10-08 |
