@@ -616,7 +616,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-10-01 |
 | [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-10-01 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-01 |
-| [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-10-01 |
+| [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-01 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-10-01 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-10-01 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-01 |
