@@ -518,7 +518,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-10-17 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-10-17 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
-| [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Medium | 2026-10-16 |
+| [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-10-16 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-16 |
 | [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-10-16 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-10-16 |
