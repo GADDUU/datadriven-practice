@@ -66,7 +66,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones We Watch](./practice/sql/the-ones-we-watch) | SQL | Medium | 2026-11-12 |
 | [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Easy | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
-| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Easy | 2026-11-11 |
+| [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-11-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-11-11 |
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-11-11 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-11-11 |
