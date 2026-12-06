@@ -523,7 +523,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Medium | 2026-10-16 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Medium | 2026-10-16 |
 | [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Medium | 2026-10-16 |
-| [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Easy | 2026-10-16 |
+| [High-Spend 2025 Campaigns](./practice/sql/high-spend-year-1-campaigns) | SQL | Medium | 2026-10-16 |
 | [Broken Promises Between Tables](./practice/sql/broken-promises-between-tables) | SQL | Medium | 2026-10-15 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-15 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-10-15 |
