@@ -88,7 +88,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Medium | 2026-11-11 |
 | [Average Fulfillment Lag](./practice/sql/average-fulfillment-lag) | SQL | Medium | 2026-11-11 |
 | [The Merge Counter](./practice/sql/the-merge-counter) | SQL | Easy | 2026-11-11 |
-| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Easy | 2026-11-10 |
+| [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-11-10 |
 | [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-11-10 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-11-10 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-11-10 |
