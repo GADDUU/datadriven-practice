@@ -143,7 +143,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-11-08 |
 | [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Medium | 2026-11-08 |
 | [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Medium | 2026-11-08 |
-| [Nodes by Region and Type](./practice/sql/nodes-by-region-and-type) | SQL | Medium | 2026-11-08 |
+| [Nodes by Region and Type](./practice/sql/nodes-by-region-and-type) | SQL | Easy | 2026-11-08 |
 | [Product Transaction Counts](./practice/sql/product-transaction-counts) | SQL | Easy | 2026-11-08 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-11-08 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-11-08 |
