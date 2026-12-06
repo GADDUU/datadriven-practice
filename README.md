@@ -530,7 +530,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Easy | 2026-10-15 |
 | [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Medium | 2026-10-15 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-10-15 |
-| [Parallel Traces](./practice/sql/parallel-traces) | SQL | Medium | 2026-10-14 |
+| [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-10-14 |
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-10-14 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-14 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-10-14 |
