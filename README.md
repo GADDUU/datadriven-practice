@@ -360,7 +360,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Log Priority](./practice/sql/log-priority) | SQL | Easy | 2026-10-23 |
 | [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Hard | 2026-10-23 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Hard | 2026-10-23 |
-| [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Easy | 2026-10-23 |
+| [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-10-23 |
 | [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-10-23 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-10-23 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-10-23 |
