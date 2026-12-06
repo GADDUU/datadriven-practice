@@ -315,7 +315,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Going Once](./practice/sql/going-once) | SQL | Medium | 2026-10-28 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Easy | 2026-10-28 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Medium | 2026-10-28 |
-| [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Medium | 2026-10-28 |
+| [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-10-28 |
 | [Where the Money Goes](./practice/sql/where-the-money-goes) | SQL | Medium | 2026-10-28 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-27 |
