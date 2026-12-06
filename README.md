@@ -120,7 +120,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-11-10 |
 | [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-11-10 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Medium | 2026-11-10 |
-| [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Medium | 2026-11-10 |
+| [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-11-10 |
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-11-10 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-11-10 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-11-10 |
