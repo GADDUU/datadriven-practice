@@ -574,7 +574,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-10-04 |
 | [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-10-04 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
-| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Medium | 2026-10-04 |
+| [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-10-02 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-10-02 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-10-02 |
