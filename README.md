@@ -424,7 +424,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-10-21 |
 | [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-10-21 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
-| [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Medium | 2026-10-21 |
+| [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-10-21 |
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-10-21 |
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-10-21 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-10-21 |
