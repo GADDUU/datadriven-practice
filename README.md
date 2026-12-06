@@ -185,7 +185,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [API Token Churn Rate](./practice/sql/api-token-churn-rate) | SQL | Medium | 2026-11-06 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Easy | 2026-11-06 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
-| [Top Shelf](./practice/sql/top-shelf) | SQL | Easy | 2026-11-06 |
+| [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-11-06 |
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-11-06 |
 | [Average Sessions Per User](./practice/sql/average-sessions-per-user) | SQL | Easy | 2026-11-06 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-06 |
