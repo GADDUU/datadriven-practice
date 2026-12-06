@@ -328,7 +328,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-10-27 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Hard | 2026-10-27 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Medium | 2026-10-26 |
-| [Price Check](./practice/sql/price-check) | SQL | Easy | 2026-10-26 |
+| [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-10-26 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-10-26 |
 | [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-10-26 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-10-26 |
