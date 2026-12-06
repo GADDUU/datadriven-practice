@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-21 |
 | [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Easy | 2026-11-20 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Medium | 2026-11-19 |
-| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Medium | 2026-11-19 |
+| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-11-19 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-11-19 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-11-19 |
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-11-19 |
