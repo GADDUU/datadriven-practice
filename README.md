@@ -166,7 +166,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Medium | 2026-11-07 |
 | [Top Alert Resolvers](./practice/sql/top-alert-resolvers) | SQL | Medium | 2026-11-07 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-11-07 |
-| [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Medium | 2026-11-07 |
+| [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-11-07 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-11-06 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-11-06 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-11-06 |
