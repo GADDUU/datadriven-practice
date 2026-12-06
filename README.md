@@ -289,7 +289,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-11-01 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-31 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Easy | 2026-10-30 |
-| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Easy | 2026-10-30 |
+| [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-30 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-10-30 |
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-30 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-10-30 |
