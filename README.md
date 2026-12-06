@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-11-11 |
 | [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Medium | 2026-11-11 |
 | [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-11-11 |
-| [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Medium | 2026-11-11 |
+| [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-11-11 |
 | [Pod CPU to Memory Ratio](./practice/sql/pod-cpu-to-memory-ratio) | SQL | Easy | 2026-11-11 |
 | [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-11-11 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-11-11 |
