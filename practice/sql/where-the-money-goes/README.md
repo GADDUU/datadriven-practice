@@ -2,7 +2,7 @@
 
 *Every provider has one service quietly eating the budget. Find it.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/where_the_money_goes)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_money_goes)
 
 ## How it went
 
