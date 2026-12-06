@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Only Here](./practice/sql/only-here) | SQL | Hard | 2026-11-27 |
 | [Kings for a Day](./practice/sql/kings-for-a-day) | SQL | Medium | 2026-11-26 |
 | [Against the Clock](./practice/sql/against-the-clock) | SQL | Easy | 2026-11-25 |
-| [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Medium | 2026-11-24 |
+| [Even the Silent Ones](./practice/sql/even-the-silent-ones) | SQL | Hard | 2026-11-24 |
 | [Biggest Deployment Decline](./practice/sql/biggest-deployment-decline) | SQL | Medium | 2026-11-24 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-11-23 |
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
