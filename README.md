@@ -439,7 +439,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-10-21 |
 | [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Easy | 2026-10-21 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-20 |
-| [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Easy | 2026-10-20 |
+| [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-10-20 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-20 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-10-20 |
 | [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-10-20 |
