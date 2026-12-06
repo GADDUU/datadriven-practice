@@ -390,7 +390,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Device Mix](./practice/sql/device-mix) | SQL | Easy | 2026-10-22 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Easy | 2026-10-22 |
 | [Frequent Message Senders](./practice/sql/frequent-message-senders) | SQL | Medium | 2026-10-22 |
-| [Regional Status](./practice/sql/regional-status) | SQL | Easy | 2026-10-22 |
+| [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-10-22 |
 | [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-10-22 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-10-22 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-22 |
