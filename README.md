@@ -442,7 +442,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Easy | 2026-10-20 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-20 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-10-20 |
-| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Easy | 2026-10-20 |
+| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-10-20 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-10-20 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-10-20 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-10-20 |
