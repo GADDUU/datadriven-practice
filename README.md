@@ -422,7 +422,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Peak Hour Power Callers](./practice/sql/peak-hour-power-callers) | SQL | Medium | 2026-10-21 |
 | [Super Reviewers](./practice/sql/super-reviewers) | SQL | Medium | 2026-10-21 |
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-10-21 |
-| [Status Report](./practice/sql/status-report) | SQL | Easy | 2026-10-21 |
+| [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-10-21 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-10-21 |
 | [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-10-21 |
