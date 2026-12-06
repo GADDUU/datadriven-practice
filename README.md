@@ -501,7 +501,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Latest Metric Values](./practice/sql/latest-metric-values) | SQL | Easy | 2026-10-17 |
 | [Daily Session and User Counts](./practice/sql/daily-session-and-user-counts) | SQL | Medium | 2026-10-17 |
 | [Months in Motion](./practice/sql/months-in-motion) | SQL | Medium | 2026-10-17 |
-| [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Easy | 2026-10-17 |
+| [What's in a Name](./practice/sql/what-s-in-a-name) | SQL | Hard | 2026-10-17 |
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-10-17 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-10-17 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-10-17 |
