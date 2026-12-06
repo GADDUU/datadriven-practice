@@ -2,7 +2,7 @@
 
 *Treatment beat control. For these users.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/users_outperforming_control)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/users_outperforming_control)
 
 ## How it went
 
