@@ -579,7 +579,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-10-02 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Easy | 2026-10-02 |
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Easy | 2026-10-02 |
-| [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Easy | 2026-10-02 |
+| [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-10-02 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-02 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-02 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
