@@ -406,7 +406,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Medium | 2026-10-22 |
 | [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Easy | 2026-10-22 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-10-22 |
-| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-10-22 |
+| [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-10-22 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-10-21 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-10-21 |
