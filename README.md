@@ -542,7 +542,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Easy | 2026-10-13 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-10-13 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Easy | 2026-10-12 |
+| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-10-12 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-10 |
