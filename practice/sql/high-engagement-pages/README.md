@@ -2,7 +2,7 @@
 
 *Some pages hold attention longer than others.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/high_engagement_pages)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/high_engagement_pages)
 
 ## How it went
 
