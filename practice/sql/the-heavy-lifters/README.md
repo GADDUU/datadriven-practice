@@ -2,7 +2,7 @@
 
 *In some categories, a handful of big orders carry the rest.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_heavy_lifters)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_heavy_lifters)
 
 ## How it went
 
