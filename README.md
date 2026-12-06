@@ -172,7 +172,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-11-06 |
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-11-06 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-11-06 |
-| [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Easy | 2026-11-06 |
+| [Slow Production Deploys](./practice/sql/slow-production-deploys) | SQL | Medium | 2026-11-06 |
 | [Top Cost Categories](./practice/sql/top-cost-categories) | SQL | Medium | 2026-11-06 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-11-06 |
 | [Accounted For](./practice/sql/accounted-for) | SQL | Hard | 2026-11-06 |
