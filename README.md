@@ -408,7 +408,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-10-22 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Medium | 2026-10-22 |
 | [Minimum Parallel Workers](./practice/sql/minimum-parallel-workers) | SQL | Hard | 2026-10-22 |
-| [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Easy | 2026-10-21 |
+| [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-10-21 |
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-10-21 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-10-21 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-10-21 |
