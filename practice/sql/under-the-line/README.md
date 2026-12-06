@@ -2,7 +2,7 @@
 
 *Twice the average is the ceiling. Find the teams comfortably beneath it.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/under_the_line)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/under_the_line)
 
 ## How it went
 
