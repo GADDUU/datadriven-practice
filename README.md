@@ -461,7 +461,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-10-19 |
 | [Overloaded Infrastructure Nodes](./practice/sql/overloaded-infrastructure-nodes) | SQL | Medium | 2026-10-19 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-10-19 |
-| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Medium | 2026-10-19 |
+| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-10-19 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-10-19 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-19 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-10-19 |
