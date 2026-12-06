@@ -470,7 +470,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Easy | 2026-10-19 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-10-19 |
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-10-19 |
-| [Active Duo](./practice/sql/active-duo) | SQL | Medium | 2026-10-19 |
+| [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-19 |
 | [Regional Profits](./practice/sql/regional-profits) | SQL | Medium | 2026-10-19 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-19 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-19 |
