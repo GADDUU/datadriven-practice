@@ -488,7 +488,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Easy | 2026-10-18 |
 | [The Transaction Breakdown](./practice/sql/the-transaction-breakdown) | SQL | Easy | 2026-10-18 |
 | [Long Messages](./practice/sql/long-messages) | SQL | Medium | 2026-10-18 |
-| [Between Worlds](./practice/sql/between-worlds) | SQL | Easy | 2026-10-18 |
+| [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-10-18 |
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-10-18 |
 | [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-10-18 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-18 |
