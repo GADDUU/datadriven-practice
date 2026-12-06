@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [DQ Fail Rate by Table](./practice/sql/dq-fail-rate-by-table) | SQL | Medium | 2026-11-12 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-11-12 |
 | [The Ones We Watch](./practice/sql/the-ones-we-watch) | SQL | Medium | 2026-11-12 |
-| [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Easy | 2026-11-12 |
+| [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Hard | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [Provider Cost Change H1](./practice/sql/provider-cost-change-h1) | SQL | Medium | 2026-11-11 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-11-11 |
