@@ -222,7 +222,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Medium | 2026-11-05 |
 | [Second Highest Salary](./practice/sql/second-highest-salary) | SQL | Easy | 2026-11-05 |
-| [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Medium | 2026-11-05 |
+| [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-11-05 |
 | [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-05 |
 | [Services With Most Error Occurrences](./practice/sql/services-with-most-error-occurrences) | SQL | Medium | 2026-11-05 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
