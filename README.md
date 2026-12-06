@@ -412,7 +412,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-10-21 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-10-21 |
 | [Yearly Output](./practice/sql/yearly-output) | SQL | Easy | 2026-10-21 |
-| [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Medium | 2026-10-21 |
+| [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-10-21 |
 | [Average API Latency by Year](./practice/sql/average-api-latency-by-year) | SQL | Easy | 2026-10-21 |
 | [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-10-21 |
 | [Successful Pipeline Runs](./practice/sql/successful-pipeline-runs) | SQL | Medium | 2026-10-21 |
