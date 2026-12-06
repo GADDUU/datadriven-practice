@@ -476,7 +476,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Medium | 2026-10-19 |
 | [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-10-19 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-10-19 |
-| [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-10-19 |
+| [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-10-18 |
 | [Lowest Average Price Category](./practice/sql/lowest-average-price-category) | SQL | Easy | 2026-10-18 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-10-18 |
