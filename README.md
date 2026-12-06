@@ -276,7 +276,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Medium | 2026-11-01 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Easy | 2026-11-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-01 |
-| [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Easy | 2026-11-01 |
+| [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-11-01 |
 | [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-11-01 |
 | [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-11-01 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-11-01 |
