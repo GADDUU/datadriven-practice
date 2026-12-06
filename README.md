@@ -244,7 +244,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Medium | 2026-11-04 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Medium | 2026-11-04 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Medium | 2026-11-04 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Medium | 2026-11-04 |
+| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-04 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-11-04 |
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-11-04 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Medium | 2026-11-04 |
