@@ -344,7 +344,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Easy | 2026-10-25 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Hard | 2026-10-25 |
 | [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-25 |
-| [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Easy | 2026-10-25 |
+| [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-25 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-10-25 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-10-25 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
