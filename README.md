@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-11-05 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Medium | 2026-11-05 |
 | [Closing the Books](./practice/sql/closing-the-books) | SQL | Easy | 2026-11-05 |
-| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Medium | 2026-11-05 |
+| [Department Snapshot](./practice/sql/department-snapshot) | SQL | Easy | 2026-11-05 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-11-05 |
 | [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Medium | 2026-11-05 |
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-05 |
