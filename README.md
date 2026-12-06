@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Medium | 2026-11-14 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-11-14 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-11-14 |
-| [Crowned Together](./practice/sql/crowned-together) | SQL | Medium | 2026-11-14 |
+| [Crowned Together](./practice/sql/crowned-together) | SQL | Easy | 2026-11-14 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-11-14 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-11-14 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-11-14 |
