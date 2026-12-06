@@ -181,7 +181,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Month With Fewest Deploys](./practice/sql/month-with-fewest-deploys) | SQL | Medium | 2026-11-06 |
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Medium | 2026-11-06 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Medium | 2026-11-06 |
-| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-11-06 |
+| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Hard | 2026-11-06 |
 | [API Token Churn Rate](./practice/sql/api-token-churn-rate) | SQL | Medium | 2026-11-06 |
 | [Q by Q](./practice/sql/q-by-q) | SQL | Medium | 2026-11-06 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
