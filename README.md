@@ -124,7 +124,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-11-10 |
 | [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-11-10 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Medium | 2026-11-10 |
-| [Purchase Log](./practice/sql/purchase-log) | SQL | Easy | 2026-11-10 |
+| [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-11-10 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-11-10 |
 | [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-11-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-11-10 |
