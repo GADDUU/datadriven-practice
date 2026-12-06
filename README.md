@@ -581,7 +581,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Two Names on the Ledger](./practice/sql/two-names-on-the-ledger) | SQL | Easy | 2026-10-02 |
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Easy | 2026-10-02 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-02 |
-| [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Easy | 2026-10-02 |
+| [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-02 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-02 |
