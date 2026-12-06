@@ -2,7 +2,7 @@
 
 *Every impression is a face in the crowd; some we can name, the rest are strangers. Measure the gap, campaign by campaign.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/accounted_for)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/accounted_for)
 
 ## How it went
 
