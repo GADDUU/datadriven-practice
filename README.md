@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
 | [The Crowded Hour](./practice/sql/the-crowded-hour) | SQL | Hard | 2026-11-27 |
