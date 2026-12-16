@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-12-16 |
 | [The Upgrade Divide](./practice/sql/the-upgrade-divide) | SQL | Hard | 2026-12-16 |
 | [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-12-16 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-16 |
