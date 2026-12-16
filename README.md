@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Upgrade Divide](./practice/sql/the-upgrade-divide) | SQL | Hard | 2026-12-16 |
 | [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-12-16 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-16 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-12-16 |
