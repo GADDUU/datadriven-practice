@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-17 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
 | [Repeat Purchase Window](./practice/sql/repeat-purchase-window) | SQL | Medium | 2026-12-17 |
 | [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-12-17 |
