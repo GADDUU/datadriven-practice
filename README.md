@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
 | [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-12-17 |
 | [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-12-17 |
 | [Return on Patience](./practice/sql/return-on-patience) | SQL | Easy | 2026-12-17 |
