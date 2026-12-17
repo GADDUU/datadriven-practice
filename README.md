@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-17 |
 | [Session Rank](./practice/sql/session-rank) | SQL | Medium | 2026-12-17 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-17 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
