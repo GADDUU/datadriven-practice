@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Engagement Gap](./practice/sql/the-engagement-gap) | SQL | Medium | 2026-12-17 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-17 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-17 |
 | [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-17 |
