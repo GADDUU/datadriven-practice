@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-12-17 |
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-12-17 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
 | [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-12-17 |
