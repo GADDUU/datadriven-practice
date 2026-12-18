@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-18 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
 | [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-12-18 |
