@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-12-18 |
 | [Session Count Distribution](./practice/sql/session-count-distribution) | SQL | Easy | 2026-12-18 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-18 |
