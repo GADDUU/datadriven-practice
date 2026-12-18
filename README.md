@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-18 |
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Easy | 2026-12-18 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Easy | 2026-12-18 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-18 |
