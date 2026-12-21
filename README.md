@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-18 |
 | [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Easy | 2026-12-18 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-18 |
-| [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Easy | 2026-12-18 |
+| [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Medium | 2026-12-18 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-18 |
 | [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-18 |
 | [Best Accuracy to Training Time Ratio](./practice/sql/best-accuracy-to-training-time-ratio) | SQL | Hard | 2026-12-17 |
