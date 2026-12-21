@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Medium | 2026-12-20 |
+| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-18 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
 | [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
