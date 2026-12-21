@@ -2,7 +2,7 @@
 
 *What did each customer's spending do since the month before?*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/the_quiet_months)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_quiet_months)
 
 ## How it went
 
