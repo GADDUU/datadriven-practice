@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-22 |
 | [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-12-22 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-22 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-22 |
