@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Easy | 2026-12-22 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-12-22 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-12-22 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-22 |
