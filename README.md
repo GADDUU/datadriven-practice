@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-12-22 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-22 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-22 |
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-22 |
