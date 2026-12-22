@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-22 |
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-22 |
 | [The Unbroken Ones](./practice/sql/the-unbroken-ones) | SQL | Easy | 2026-12-22 |
 | [Bookends of the Week](./practice/sql/bookends-of-the-week) | SQL | Hard | 2026-12-22 |
