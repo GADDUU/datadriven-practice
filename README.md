@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-12-22 |
 | [Successful Call Volume per Endpoint](./practice/sql/successful-call-volume-per-endpoint) | SQL | Easy | 2026-12-22 |
 | [Largest Group](./practice/sql/largest-group) | SQL | Easy | 2026-12-22 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-12-22 |
