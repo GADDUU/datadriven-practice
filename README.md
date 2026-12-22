@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
 | [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
