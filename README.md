@@ -184,7 +184,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-11-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-11-10 |
 | [Average Search Results Per User](./practice/sql/average-search-results-per-user) | SQL | Hard | 2026-11-09 |
-| [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-11-09 |
+| [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-11-09 |
 | [Where the Exports Land](./practice/sql/where-the-exports-land) | SQL | Medium | 2026-11-09 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-11-09 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
