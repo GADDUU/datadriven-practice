@@ -308,7 +308,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-11-03 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-03 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-11-03 |
-| [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-03 |
+| [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-03 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-11-03 |
 | [Top Batch Job Under Priority 1](./practice/sql/top-batch-job-under-priority-1) | SQL | Medium | 2026-11-03 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-11-03 |
