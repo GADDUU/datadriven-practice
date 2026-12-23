@@ -679,7 +679,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-01 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-10-01 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-01 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-10-01 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-10-01 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-01 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-01 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-01 |
