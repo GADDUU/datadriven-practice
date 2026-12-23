@@ -687,7 +687,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-30 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-09-30 |
-| [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-09-30 |
+| [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-09-30 |
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-09-30 |
 | [In So Many Words](./practice/sql/in-so-many-words) | SQL | Easy | 2026-09-30 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-09-30 |
