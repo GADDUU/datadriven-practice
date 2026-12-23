@@ -598,7 +598,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-13 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-12 |
-| [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
+| [Screen Time](./practice/sql/screen-time) | SQL | Medium | 2026-10-12 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-10-10 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-09 |
