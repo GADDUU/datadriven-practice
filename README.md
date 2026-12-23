@@ -342,7 +342,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-01 |
 | [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-11-01 |
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-11-01 |
-| [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-31 |
+| [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-10-31 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-10-30 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-30 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-10-30 |
