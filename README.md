@@ -640,7 +640,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-02 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-10-02 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-02 |
 | [Where Users Linger](./practice/sql/where-users-linger) | SQL | Hard | 2026-10-02 |
 | [Ghosts in the Campaign](./practice/sql/ghosts-in-the-campaign) | SQL | Hard | 2026-10-02 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-10-02 |
