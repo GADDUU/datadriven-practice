@@ -688,7 +688,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-30 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-09-30 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-09-30 |
-| [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Medium | 2026-09-30 |
+| [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-09-30 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-09-30 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-09-30 |
 | [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-09-30 |
