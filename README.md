@@ -707,7 +707,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-09-29 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-09-29 |
-| [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-09-29 |
+| [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-09-29 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-29 |
