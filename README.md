@@ -718,7 +718,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-27 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-27 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-09-26 |
-| [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-09-25 |
+| [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-24 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-09-22 |
