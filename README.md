@@ -596,7 +596,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-10-13 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-13 |
-| [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-10-13 |
+| [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-12 |
 | [Platform Speed](./practice/sql/platform-speed) | SQL | Medium | 2026-10-12 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
