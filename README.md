@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-12-17 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-17 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-17 |
-| [Find the Fifth Largest Cost](./practice/sql/find-the-fifth-largest-cost) | SQL | Medium | 2026-12-17 |
+| [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-12-17 |
 | [Session Rank](./practice/sql/session-rank) | SQL | Medium | 2026-12-17 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-17 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
