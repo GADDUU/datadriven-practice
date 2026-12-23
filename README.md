@@ -334,7 +334,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-11-01 |
 | [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-11-01 |
 | [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-11-01 |
-| [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-11-01 |
+| [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-11-01 |
 | [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Medium | 2026-11-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-01 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-11-01 |
