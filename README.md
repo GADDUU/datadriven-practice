@@ -691,7 +691,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-09-30 |
 | [Long Searches Containing 'er'](./practice/sql/long-searches-containing-er) | SQL | Easy | 2026-09-30 |
 | [Break Through](./practice/sql/break-through) | SQL | Hard | 2026-09-30 |
-| [Transaction Source Features](./practice/sql/transaction-source-features) | SQL | Medium | 2026-09-30 |
+| [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-09-30 |
 | [Sirens and Smoke](./practice/sql/sirens-and-smoke) | SQL | Hard | 2026-09-30 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-09-30 |
 | [The Pecking Order](./practice/sql/the-pecking-order) | SQL | Hard | 2026-09-30 |
