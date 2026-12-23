@@ -714,7 +714,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-29 |
 | [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-29 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-09-28 |
-| [The Budget Line](./practice/sql/the-budget-line) | SQL | Hard | 2026-09-27 |
+| [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-09-27 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-27 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-27 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-09-26 |
