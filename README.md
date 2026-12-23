@@ -712,7 +712,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-09-29 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-09-29 |
-| [Total Cost by Category](./practice/sql/total-cost-by-category) | SQL | Easy | 2026-09-29 |
+| [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-29 |
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-09-28 |
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-09-27 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-27 |
