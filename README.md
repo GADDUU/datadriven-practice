@@ -203,7 +203,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-11-08 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-11-08 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
-| [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-11-07 |
+| [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-11-07 |
 | [Higher Than Supervisor](./practice/sql/higher-than-supervisor) | SQL | Medium | 2026-11-07 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-11-07 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-07 |
