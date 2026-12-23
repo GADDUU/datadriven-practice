@@ -611,7 +611,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
-| [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-10-05 |
+| [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-10-05 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-10-05 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-10-05 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-05 |
