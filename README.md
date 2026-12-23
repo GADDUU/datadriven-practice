@@ -476,7 +476,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-10-21 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-21 |
 | [Super Reviewers](./practice/sql/super-reviewers) | SQL | Hard | 2026-10-21 |
-| [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-10-21 |
+| [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-10-21 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-10-21 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-10-21 |
