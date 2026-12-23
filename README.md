@@ -703,7 +703,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-09-29 |
 | [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-09-29 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-29 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-09-29 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-29 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-09-29 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-09-29 |
