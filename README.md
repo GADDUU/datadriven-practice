@@ -560,7 +560,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-10-17 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-17 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-17 |
-| [CDN Traffic by Day and Hour](./practice/sql/cdn-traffic-by-day-and-hour) | SQL | Medium | 2026-10-17 |
+| [The Weight of the Week](./practice/sql/the-weight-of-the-week) | SQL | Medium | 2026-10-17 |
 | [Two-Way Street](./practice/sql/two-way-street) | SQL | Medium | 2026-10-17 |
 | [Top Users by Recent Spend](./practice/sql/top-users-by-recent-spend) | SQL | Medium | 2026-10-17 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-10-17 |
