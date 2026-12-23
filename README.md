@@ -297,7 +297,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-11-04 |
 | [In the Shadow of the Peak](./practice/sql/in-the-shadow-of-the-peak) | SQL | Hard | 2026-11-04 |
 | [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-11-04 |
-| [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-11-04 |
+| [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-11-04 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-11-04 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-11-04 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-11-04 |
