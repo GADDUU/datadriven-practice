@@ -583,7 +583,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-15 |
 | [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-10-15 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-10-15 |
-| [All Known Endpoints](./practice/sql/all-known-endpoints) | SQL | Hard | 2026-10-15 |
+| [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-10-15 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-10-15 |
 | [Parallel Traces](./practice/sql/parallel-traces) | SQL | Hard | 2026-10-14 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-10-14 |
