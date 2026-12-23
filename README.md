@@ -94,7 +94,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-11-14 |
-| [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-11-14 |
+| [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-11-14 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-11-14 |
 | [Crowned Together](./practice/sql/crowned-together) | SQL | Easy | 2026-11-14 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-11-14 |
