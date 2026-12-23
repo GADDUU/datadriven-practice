@@ -505,7 +505,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Low-Volume Stream Topics](./practice/sql/low-volume-stream-topics) | SQL | Easy | 2026-10-20 |
 | [Models With Variable Accuracy](./practice/sql/models-with-variable-accuracy) | SQL | Medium | 2026-10-20 |
 | [Deploy Cadence](./practice/sql/deploy-cadence) | SQL | Easy | 2026-10-20 |
-| [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-10-20 |
+| [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-20 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-20 |
 | [Unique Visitors](./practice/sql/unique-visitors) | SQL | Medium | 2026-10-20 |
 | [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-10-20 |
