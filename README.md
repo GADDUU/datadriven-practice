@@ -261,7 +261,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-11-05 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-05 |
 | [Top 3 Revenue Months](./practice/sql/top-3-revenue-months) | SQL | Easy | 2026-11-05 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-11-05 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-05 |
 | [The Ides of March](./practice/sql/the-ides-of-march) | SQL | Easy | 2026-11-05 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-11-05 |
 | [March Revenue by Customer](./practice/sql/march-revenue-by-customer) | SQL | Easy | 2026-11-05 |
