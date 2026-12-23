@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Bookends of the Week](./practice/sql/bookends-of-the-week) | SQL | Hard | 2026-12-22 |
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
-| [Sent From Elsewhere](./practice/sql/sent-from-elsewhere) | SQL | Easy | 2026-12-21 |
+| [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
 | [Users Who Churned in February](./practice/sql/users-who-churned-in-february) | SQL | Medium | 2026-12-18 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
