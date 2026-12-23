@@ -402,7 +402,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-25 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-10-25 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-10-25 |
-| [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
+| [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-10-23 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-10-23 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-10-23 |
