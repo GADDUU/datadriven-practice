@@ -455,7 +455,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-10-22 |
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-10-22 |
 | [Second Highest Value](./practice/sql/second-highest-value) | SQL | Easy | 2026-10-22 |
-| [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-10-22 |
+| [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-10-22 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-10-22 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-22 |
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-10-22 |
