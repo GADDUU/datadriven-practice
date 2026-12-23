@@ -716,7 +716,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Lion's Share](./practice/sql/the-lion-s-share) | SQL | Medium | 2026-09-28 |
 | [The Budget Line](./practice/sql/the-budget-line) | SQL | Hard | 2026-09-27 |
 | [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-09-27 |
-| [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-09-27 |
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-27 |
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-09-26 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
