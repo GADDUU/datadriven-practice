@@ -649,7 +649,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-01 |
 | [Search Terms Starting With G](./practice/sql/search-terms-starting-with-g) | SQL | Medium | 2026-10-01 |
-| [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-10-01 |
+| [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-10-01 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-01 |
 | [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-10-01 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-10-01 |
