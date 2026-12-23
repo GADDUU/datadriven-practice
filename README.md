@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-12-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-12-17 |
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-17 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-12-16 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-16 |
 | [The Upgrade Divide](./practice/sql/the-upgrade-divide) | SQL | Hard | 2026-12-16 |
 | [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-12-16 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-16 |
