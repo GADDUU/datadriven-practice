@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-11-10 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-11-10 |
-| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-11-10 |
+| [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-11-10 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-11-10 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-11-10 |
 | [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-11-10 |
