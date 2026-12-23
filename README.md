@@ -538,7 +538,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-10-18 |
 | [Content Session Counts](./practice/sql/content-session-counts) | SQL | Easy | 2026-10-18 |
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-10-18 |
-| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-10-18 |
+| [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-18 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-10-18 |
 | [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-10-18 |
 | [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-10-18 |
