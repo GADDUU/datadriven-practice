@@ -340,7 +340,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-11-01 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-11-01 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-01 |
-| [Bottom 2% Services by Spend](./practice/sql/bottom-2-services-by-spend) | SQL | Hard | 2026-11-01 |
+| [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-11-01 |
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-11-01 |
 | [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-10-31 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-10-30 |
