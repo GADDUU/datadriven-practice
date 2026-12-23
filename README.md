@@ -667,7 +667,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-01 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-01 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-01 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-01 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-01 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-01 |
 | [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-10-01 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-01 |
