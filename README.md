@@ -620,7 +620,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-10-05 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-10-05 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-10-05 |
-| [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-10-05 |
+| [No Rest for Runners](./practice/sql/no-rest-for-runners) | SQL | Easy | 2026-10-05 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-05 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-05 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-05 |
