@@ -428,7 +428,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Hard | 2026-10-23 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-10-23 |
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-10-23 |
-| [Priciest Item in Each Category](./practice/sql/priciest-item-in-each-category) | SQL | Easy | 2026-10-23 |
+| [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-23 |
 | [Fastest Regions by Latency](./practice/sql/fastest-regions-by-latency) | SQL | Easy | 2026-10-23 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-10-23 |
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-10-23 |
