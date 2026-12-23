@@ -706,7 +706,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-29 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
 | [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-09-29 |
-| [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Medium | 2026-09-29 |
+| [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-09-29 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-09-29 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-29 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-09-29 |
