@@ -594,7 +594,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-14 |
 | [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
-| [User Age Ranking](./practice/sql/user-age-ranking) | SQL | Medium | 2026-10-13 |
+| [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-10-13 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-13 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-10-13 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-12 |
