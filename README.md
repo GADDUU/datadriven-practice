@@ -626,7 +626,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-05 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-05 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
-| [Metric Value Pairs Over Threshold](./practice/sql/metric-value-pairs-over-threshold) | SQL | Medium | 2026-10-04 |
+| [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-10-04 |
 | [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-10-04 |
 | [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
