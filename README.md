@@ -244,7 +244,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-11-06 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-11-06 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-06 |
-| [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-11-06 |
+| [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-11-06 |
 | [Longest Deploy With Full Identifier](./practice/sql/longest-deploy-with-full-identifier) | SQL | Medium | 2026-11-06 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-06 |
 | [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-11-06 |
