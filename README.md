@@ -577,7 +577,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-16 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-10-16 |
 | [Completion Rate](./practice/sql/completion-rate) | SQL | Hard | 2026-10-16 |
-| [Three-Value Sum Combinations](./practice/sql/three-value-sum-combinations) | SQL | Hard | 2026-10-16 |
+| [Three for the Money](./practice/sql/three-for-the-money) | SQL | Hard | 2026-10-16 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-10-16 |
 | [Failure to Appear](./practice/sql/failure-to-appear) | SQL | Medium | 2026-10-15 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-15 |
