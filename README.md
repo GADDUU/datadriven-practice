@@ -495,7 +495,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-21 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-20 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-10-20 |
-| [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-20 |
+| [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-10-20 |
 | [Shared Endpoints](./practice/sql/shared-endpoints) | SQL | Medium | 2026-10-20 |
 | [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-10-20 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-10-20 |
