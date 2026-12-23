@@ -450,7 +450,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-10-22 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-22 |
 | [Push Opens by Platform and Campaign](./practice/sql/push-opens-by-platform-and-campaign) | SQL | Medium | 2026-10-22 |
-| [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-10-22 |
+| [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-22 |
 | [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-10-22 |
 | [Top 2 Active Push Days](./practice/sql/top-2-active-push-days) | SQL | Easy | 2026-10-22 |
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-10-22 |
