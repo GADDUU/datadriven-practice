@@ -592,7 +592,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-10-14 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-10-14 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-14 |
-| [Busy Authors](./practice/sql/busy-authors) | SQL | Hard | 2026-10-14 |
+| [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-10-14 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-14 |
 | [Age Before Beauty](./practice/sql/age-before-beauty) | SQL | Medium | 2026-10-13 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-10-13 |
