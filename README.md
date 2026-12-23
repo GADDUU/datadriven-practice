@@ -351,7 +351,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-10-30 |
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-10-30 |
 | [Auth Endpoint Callers](./practice/sql/auth-endpoint-callers) | SQL | Easy | 2026-10-30 |
-| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-10-30 |
+| [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-30 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [Peak Metric Per Department](./practice/sql/peak-metric-per-department) | SQL | Easy | 2026-10-30 |
 | [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-10-30 |
