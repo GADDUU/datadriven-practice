@@ -207,7 +207,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Higher Than Supervisor](./practice/sql/higher-than-supervisor) | SQL | Medium | 2026-11-07 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-11-07 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-07 |
-| [Content Page Spreads](./practice/sql/content-page-spreads) | SQL | Hard | 2026-11-07 |
+| [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-11-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-11-07 |
 | [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-07 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-07 |
