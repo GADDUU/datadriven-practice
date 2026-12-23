@@ -702,7 +702,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-09-29 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-09-29 |
 | [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-09-29 |
-| [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-29 |
+| [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-09-29 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-29 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
 | [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-09-29 |
