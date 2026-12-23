@@ -61,7 +61,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Medium | 2026-12-16 |
 | [Latest Migration Output per Author](./practice/sql/latest-migration-output-per-author) | SQL | Medium | 2026-12-16 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-12-16 |
-| [Top Average By Region](./practice/sql/top-average-by-region) | SQL | Easy | 2026-12-15 |
+| [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
 | [The Phantom Readers](./practice/sql/the-phantom-readers) | SQL | Medium | 2026-12-12 |
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
