@@ -606,7 +606,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-08 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-08 |
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-10-07 |
-| [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-07 |
+| [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-07 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-10-07 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
