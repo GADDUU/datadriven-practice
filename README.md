@@ -373,7 +373,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-10-28 |
 | [Where the Money Goes](./practice/sql/where-the-money-goes) | SQL | Medium | 2026-10-28 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-27 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-27 |
 | [Top Users by Session Time](./practice/sql/top-users-by-session-time) | SQL | Easy | 2026-10-27 |
 | [Session Duration by Account Status](./practice/sql/session-duration-by-account-status) | SQL | Medium | 2026-10-27 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-10-27 |
