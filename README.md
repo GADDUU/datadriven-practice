@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-11-14 |
 | [Mutual Channel Connections](./practice/sql/mutual-channel-connections) | SQL | Medium | 2026-11-14 |
 | [The Above Average](./practice/sql/the-above-average) | SQL | Easy | 2026-11-14 |
-| [Category Buyers](./practice/sql/category-buyers) | SQL | Easy | 2026-11-14 |
+| [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-11-14 |
 | [Repos with More Builds Than Commits](./practice/sql/repos-with-more-builds-than-commits) | SQL | Easy | 2026-11-14 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Medium | 2026-11-14 |
 | [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-11-13 |
