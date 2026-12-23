@@ -683,7 +683,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-01 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-01 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-01 |
-| [Top 10 Model Accuracies](./practice/sql/top-10-model-accuracies) | SQL | Medium | 2026-10-01 |
+| [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-10-01 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-30 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-09-30 |
