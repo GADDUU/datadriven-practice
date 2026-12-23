@@ -589,7 +589,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-10-14 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-14 |
 | [The Longest Take](./practice/sql/the-longest-take) | SQL | Hard | 2026-10-14 |
-| [Errors With Service Health](./practice/sql/errors-with-service-health) | SQL | Hard | 2026-10-14 |
+| [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-10-14 |
 | [The Weight of Words](./practice/sql/the-weight-of-words) | SQL | Hard | 2026-10-14 |
 | [The Waiting Room](./practice/sql/the-waiting-room) | SQL | Hard | 2026-10-14 |
 | [The Honor Roll](./practice/sql/the-honor-roll) | SQL | Hard | 2026-10-14 |
