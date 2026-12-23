@@ -299,7 +299,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-11-04 |
 | [Top 10 CPU-Heavy Nodes](./practice/sql/top-10-cpu-heavy-nodes) | SQL | Easy | 2026-11-04 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-11-04 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-11-04 |
+| [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-11-04 |
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-11-04 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
