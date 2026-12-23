@@ -306,7 +306,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-11-03 |
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Hard | 2026-11-03 |
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-11-03 |
-| [Activity Histogram](./practice/sql/activity-histogram) | SQL | Easy | 2026-11-03 |
+| [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-03 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-11-03 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-03 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-11-03 |
