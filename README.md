@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-16 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-12-16 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-16 |
-| [Deploy Outcomes by Service](./practice/sql/deploy-outcomes-by-service) | SQL | Medium | 2026-12-16 |
+| [Ship and Tell](./practice/sql/ship-and-tell) | SQL | Medium | 2026-12-16 |
 | [Latest Migration Output per Author](./practice/sql/latest-migration-output-per-author) | SQL | Medium | 2026-12-16 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-12-16 |
 | [The Splurge](./practice/sql/the-splurge) | SQL | Easy | 2026-12-15 |
