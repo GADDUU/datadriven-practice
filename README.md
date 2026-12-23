@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-11-19 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-11-19 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-19 |
-| [Days with More Edited Than Unedited Messages](./practice/sql/days-with-more-edited-than-unedited-messages) | SQL | Medium | 2026-11-19 |
+| [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-11-19 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Dirty Tables](./practice/sql/dirty-tables) | SQL | Hard | 2026-11-15 |
 | [Repository Commit Ranking](./practice/sql/repository-commit-ranking) | SQL | Easy | 2026-11-14 |
