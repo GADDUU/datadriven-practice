@@ -1,8 +1,8 @@
-# Average Fulfillment Lag
+# The Ones Who Drifted
 
-*Ordered, then... waiting.*
+*The store wants its exes back*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/average_fulfillment_lag)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_ones_who_drifted)
 
 ## How it went
 
