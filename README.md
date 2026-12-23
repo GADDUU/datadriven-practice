@@ -720,7 +720,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-09-26 |
 | [Service Alert Frequency](./practice/sql/service-alert-frequency) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
-| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-09-24 |
+| [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-24 |
 | [The Stable and the Restless](./practice/sql/the-stable-and-the-restless) | SQL | Hard | 2026-09-22 |
 
 <!-- datadriven:index:end -->
