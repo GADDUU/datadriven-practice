@@ -487,7 +487,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Session Pulse](./practice/sql/session-pulse) | SQL | Medium | 2026-10-21 |
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-10-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-10-21 |
-| [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-21 |
+| [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-10-21 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-21 |
 | [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-10-21 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-10-21 |
