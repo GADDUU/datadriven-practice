@@ -528,7 +528,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-19 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-19 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-19 |
-| [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-19 |
+| [Paid in Attention](./practice/sql/paid-in-attention) | SQL | Hard | 2026-10-19 |
 | [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-10-19 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
