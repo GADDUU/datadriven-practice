@@ -605,7 +605,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Versions of the Truth](./practice/sql/versions-of-the-truth) | SQL | Hard | 2026-10-09 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-08 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-08 |
-| [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-10-07 |
+| [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-10-07 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-07 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-10-07 |
 | [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-06 |
