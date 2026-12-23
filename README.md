@@ -346,7 +346,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-10-30 |
 | [Platform Team Feature Flags](./practice/sql/platform-team-feature-flags) | SQL | Medium | 2026-10-30 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-10-30 |
-| [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-30 |
+| [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-30 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-10-30 |
 | [The Last Checkout](./practice/sql/the-last-checkout) | SQL | Hard | 2026-10-30 |
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-10-30 |
