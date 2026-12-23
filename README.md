@@ -380,7 +380,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-10-27 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-27 |
 | [High Engagement Pages](./practice/sql/high-engagement-pages) | SQL | Medium | 2026-10-27 |
-| [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-10-27 |
+| [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-10-27 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-10-26 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-10-26 |
