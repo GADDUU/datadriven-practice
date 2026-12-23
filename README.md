@@ -572,7 +572,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones That Woke Us](./practice/sql/the-ones-that-woke-us) | SQL | Medium | 2026-10-17 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-17 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-17 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-10-16 |
 | [Node Utilization](./practice/sql/node-utilization) | SQL | Hard | 2026-10-16 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-10-16 |
