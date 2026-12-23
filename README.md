@@ -122,7 +122,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Hard | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-11-11 |
-| [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-11-11 |
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-11-11 |
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-11-11 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-11 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-11-11 |
