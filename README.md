@@ -359,7 +359,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-10-30 |
 | [Silent Users](./practice/sql/silent-users) | SQL | Medium | 2026-10-30 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-10-30 |
-| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-10-29 |
+| [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-10-29 |
 | [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-10-29 |
 | [Top 5 Slowest DNS Lookups](./practice/sql/top-5-slowest-dns-lookups) | SQL | Hard | 2026-10-29 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
