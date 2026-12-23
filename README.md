@@ -488,7 +488,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-10-21 |
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-10-21 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-21 |
-| [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-10-21 |
+| [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-21 |
 | [User Engagement Summary](./practice/sql/user-engagement-summary) | SQL | Hard | 2026-10-21 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-10-21 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-10-21 |
