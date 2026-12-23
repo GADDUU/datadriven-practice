@@ -327,7 +327,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones Who Return](./practice/sql/the-ones-who-return) | SQL | Hard | 2026-11-01 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-11-01 |
 | [Many Eyes](./practice/sql/many-eyes) | SQL | Hard | 2026-11-01 |
-| [Users Without Sessions](./practice/sql/users-without-sessions) | SQL | Medium | 2026-11-01 |
+| [Cold Feet](./practice/sql/cold-feet) | SQL | Medium | 2026-11-01 |
 | [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-11-01 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-11-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-01 |
