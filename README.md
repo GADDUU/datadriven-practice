@@ -669,7 +669,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-01 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-01 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-01 |
-| [Session Overview](./practice/sql/session-overview) | SQL | Medium | 2026-10-01 |
+| [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-10-01 |
 | [Total Engineering Cost Allocation](./practice/sql/total-engineering-cost-allocation) | SQL | Easy | 2026-10-01 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-01 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-10-01 |
