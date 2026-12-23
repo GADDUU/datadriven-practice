@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-12-17 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
 | [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-12-17 |
-| [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-12-17 |
+| [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-12-17 |
 | [Return on Patience](./practice/sql/return-on-patience) | SQL | Easy | 2026-12-17 |
 | [The Accumulator](./practice/sql/the-accumulator) | SQL | Medium | 2026-12-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-12-17 |
