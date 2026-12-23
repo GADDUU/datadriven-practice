@@ -489,7 +489,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Clean Averages](./practice/sql/clean-averages) | SQL | Medium | 2026-10-21 |
 | [Last Migration Record](./practice/sql/last-migration-record) | SQL | Easy | 2026-10-21 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-21 |
-| [User Engagement Summary](./practice/sql/user-engagement-summary) | SQL | Hard | 2026-10-21 |
+| [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-10-21 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-10-21 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-10-21 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-21 |
