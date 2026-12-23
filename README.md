@@ -322,7 +322,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [When They Opened](./practice/sql/when-they-opened) | SQL | Medium | 2026-11-02 |
 | [The Ones Still Listening](./practice/sql/the-ones-still-listening) | SQL | Hard | 2026-11-02 |
 | [Monthly Signup Counts](./practice/sql/monthly-signup-counts) | SQL | Easy | 2026-11-02 |
-| [Shared Category Purchasers](./practice/sql/shared-category-purchasers) | SQL | Medium | 2026-11-02 |
+| [Kindred Carts](./practice/sql/kindred-carts) | SQL | Medium | 2026-11-02 |
 | [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-11-01 |
 | [The Ones Who Return](./practice/sql/the-ones-who-return) | SQL | Hard | 2026-11-01 |
 | [The Opening Run](./practice/sql/the-opening-run) | SQL | Easy | 2026-11-01 |
