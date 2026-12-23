@@ -529,7 +529,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-19 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-19 |
 | [Average Compensation by Department and Status](./practice/sql/average-compensation-by-department-and-status) | SQL | Hard | 2026-10-19 |
-| [Pairwise Latency Maximum](./practice/sql/pairwise-latency-maximum) | SQL | Medium | 2026-10-19 |
+| [Same Call Twice](./practice/sql/same-call-twice) | SQL | Medium | 2026-10-19 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-19 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-10-18 |
