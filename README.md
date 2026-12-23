@@ -701,7 +701,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-09-29 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-09-29 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-09-29 |
-| [Product Name Letter Replace](./practice/sql/product-name-letter-replace) | SQL | Easy | 2026-09-29 |
+| [One Last Look](./practice/sql/one-last-look) | SQL | Easy | 2026-09-29 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-29 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-29 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
