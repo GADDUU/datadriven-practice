@@ -717,7 +717,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [A Cloud Divided](./practice/sql/a-cloud-divided) | SQL | Hard | 2026-09-27 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-09-27 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-27 |
-| [Even-ID June Signups](./practice/sql/even-id-june-signups) | SQL | Medium | 2026-09-26 |
+| [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2026-09-26 |
 | [Noise Complaint](./practice/sql/noise-complaint) | SQL | Medium | 2026-09-25 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-09-25 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-09-24 |
