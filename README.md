@@ -705,7 +705,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-29 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-09-29 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-29 |
-| [The Compliance Order](./practice/sql/the-compliance-order) | SQL | Medium | 2026-09-29 |
+| [The Old Ledger](./practice/sql/the-old-ledger) | SQL | Medium | 2026-09-29 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-09-29 |
 | [CDN-Related DNS Lookups](./practice/sql/cdn-related-dns-lookups) | SQL | Easy | 2026-09-29 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-09-29 |
