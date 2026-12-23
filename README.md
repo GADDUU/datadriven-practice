@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-17 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-16 |
 | [The Upgrade Divide](./practice/sql/the-upgrade-divide) | SQL | Hard | 2026-12-16 |
-| [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-12-16 |
+| [Picture of Health](./practice/sql/picture-of-health) | SQL | Hard | 2026-12-16 |
 | [Peak Season](./practice/sql/peak-season) | SQL | Hard | 2026-12-16 |
 | [Off Target](./practice/sql/off-target) | SQL | Hard | 2026-12-16 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-16 |
