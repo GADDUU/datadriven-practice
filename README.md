@@ -459,7 +459,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-10-22 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-22 |
 | [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-10-22 |
-| [Daily Cross-Platform Users](./practice/sql/daily-cross-platform-users) | SQL | Medium | 2026-10-22 |
+| [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-10-22 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-22 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-10-22 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
