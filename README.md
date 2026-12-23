@@ -434,7 +434,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-10-22 |
-| [Repeat Offenders of the Search Bar](./practice/sql/repeat-offenders-of-the-search-bar) | SQL | Medium | 2026-10-22 |
+| [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-10-22 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-10-22 |
 | [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-10-22 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-10-22 |
