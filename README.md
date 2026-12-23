@@ -333,7 +333,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-01 |
 | [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-11-01 |
 | [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-11-01 |
-| [Email Census](./practice/sql/email-census) | SQL | Medium | 2026-11-01 |
+| [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-11-01 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-11-01 |
 | [April and May Active Users](./practice/sql/april-and-may-active-users) | SQL | Medium | 2026-11-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-01 |
