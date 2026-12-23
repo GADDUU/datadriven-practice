@@ -521,7 +521,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-19 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-10-19 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-19 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-19 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-19 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-10-19 |
 | [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-10-19 |
