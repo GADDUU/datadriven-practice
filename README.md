@@ -520,7 +520,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-10-19 |
 | [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-10-19 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-10-19 |
-| [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-10-19 |
+| [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-19 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-19 |
 | [Busiest Pipeline Month](./practice/sql/busiest-pipeline-month) | SQL | Medium | 2026-10-19 |
