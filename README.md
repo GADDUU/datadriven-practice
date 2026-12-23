@@ -681,7 +681,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-01 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-10-01 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-10-01 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-10-01 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-01 |
 | [The Far Ends](./practice/sql/the-far-ends) | SQL | Medium | 2026-10-01 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-10-01 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-10-01 |
