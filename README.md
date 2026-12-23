@@ -547,7 +547,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Slow Creep](./practice/sql/the-slow-creep) | SQL | Medium | 2026-10-18 |
 | [Echo Chamber](./practice/sql/echo-chamber) | SQL | Hard | 2026-10-18 |
 | [Left On](./practice/sql/left-on) | SQL | Hard | 2026-10-18 |
-| [Retried Failed API Calls](./practice/sql/retried-failed-api-calls) | SQL | Hard | 2026-10-18 |
+| [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-10-18 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-18 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-10-18 |
 | [The Warm Edges](./practice/sql/the-warm-edges) | SQL | Hard | 2026-10-17 |
