@@ -404,7 +404,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-10-25 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-10-23 |
-| [Batch Job Performance Tiers](./practice/sql/batch-job-performance-tiers) | SQL | Easy | 2026-10-23 |
+| [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-10-23 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-10-23 |
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-10-23 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-10-23 |
