@@ -368,7 +368,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-10-28 |
 | [Rating Tiers](./practice/sql/rating-tiers) | SQL | Medium | 2026-10-28 |
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-10-28 |
-| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-10-28 |
+| [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-10-28 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-10-28 |
 | [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-10-28 |
 | [Where the Money Goes](./practice/sql/where-the-money-goes) | SQL | Medium | 2026-10-28 |
