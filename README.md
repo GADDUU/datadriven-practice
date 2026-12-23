@@ -664,7 +664,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-10-01 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-10-01 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-10-01 |
-| [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-10-01 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-01 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-01 |
 | [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-01 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-10-01 |
