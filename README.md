@@ -209,7 +209,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-07 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-11-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-11-07 |
-| [High-Output Creators](./practice/sql/high-output-creators) | SQL | Medium | 2026-11-07 |
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-11-07 |
 | [The Upper Rungs](./practice/sql/the-upper-rungs) | SQL | Easy | 2026-11-07 |
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-11-07 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-07 |
