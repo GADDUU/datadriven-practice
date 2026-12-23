@@ -444,7 +444,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Twice Over](./practice/sql/twice-over) | SQL | Medium | 2026-10-22 |
 | [Three of a Kind](./practice/sql/three-of-a-kind) | SQL | Medium | 2026-10-22 |
 | [Whale Watch](./practice/sql/whale-watch) | SQL | Medium | 2026-10-22 |
-| [Frequent Message Senders](./practice/sql/frequent-message-senders) | SQL | Easy | 2026-10-22 |
+| [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-10-22 |
 | [Regional Status](./practice/sql/regional-status) | SQL | Hard | 2026-10-22 |
 | [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-10-22 |
 | [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-10-22 |
