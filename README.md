@@ -492,7 +492,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [User Engagement Summary](./practice/sql/user-engagement-summary) | SQL | Hard | 2026-10-21 |
 | [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-10-21 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-10-21 |
-| [Mobile Event Counts](./practice/sql/mobile-event-counts) | SQL | Medium | 2026-10-21 |
+| [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-21 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-20 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-10-20 |
 | [Category Census](./practice/sql/category-census) | SQL | Easy | 2026-10-20 |
