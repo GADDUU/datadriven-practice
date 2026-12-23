@@ -637,7 +637,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Quiet Drain](./practice/sql/the-quiet-drain) | SQL | Hard | 2026-10-02 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-02 |
 | [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-02 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-10-02 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-10-02 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-10-02 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-02 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-10-02 |
