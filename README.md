@@ -608,7 +608,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-10-07 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-07 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-10-07 |
-| [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-06 |
+| [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-06 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-10-05 |
