@@ -621,7 +621,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-10-05 |
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-05 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-10-05 |
-| [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-10-05 |
+| [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-05 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-05 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-05 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-05 |
