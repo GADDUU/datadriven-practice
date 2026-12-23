@@ -622,7 +622,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Big Spenders](./practice/sql/big-spenders) | SQL | Easy | 2026-10-05 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-10-05 |
 | [Alert Count by Severity Tier](./practice/sql/alert-count-by-severity-tier) | SQL | Easy | 2026-10-05 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-10-05 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-10-05 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-10-05 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
