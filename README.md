@@ -617,7 +617,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-05 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-05 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
-| [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-05 |
+| [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-10-05 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-10-05 |
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-10-05 |
 | [Builds per Author per Branch](./practice/sql/builds-per-author-per-branch) | SQL | Easy | 2026-10-05 |
