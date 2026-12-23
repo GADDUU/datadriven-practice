@@ -614,7 +614,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Data Repo Fix Commits](./practice/sql/data-repo-fix-commits) | SQL | Easy | 2026-10-05 |
 | [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-10-05 |
 | [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-10-05 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-05 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-05 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-05 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-10-05 |
