@@ -79,7 +79,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-11-22 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-11-22 |
-| [Max Value Per Location](./practice/sql/max-value-per-location) | SQL | Easy | 2026-11-22 |
+| [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-11-22 |
 | [The Provinces](./practice/sql/the-provinces) | SQL | Easy | 2026-11-22 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-21 |
 | [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-11-20 |
