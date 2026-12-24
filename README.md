@@ -177,7 +177,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-11-10 |
 | [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-11-10 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-11-10 |
-| [CDN Image Request Paths](./practice/sql/cdn-image-request-paths) | SQL | Easy | 2026-11-10 |
+| [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-11-10 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-11-10 |
 | [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-11-10 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-11-10 |
