@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-11-11 |
 | [Top 100 Batch Jobs Total Output](./practice/sql/top-100-batch-jobs-total-output) | SQL | Easy | 2026-11-11 |
 | [Top Pattern Matches](./practice/sql/top-pattern-matches) | SQL | Hard | 2026-11-11 |
-| [Successful Build Duration by Repository](./practice/sql/successful-build-duration-by-repository) | SQL | Hard | 2026-11-11 |
+| [The Price of Green](./practice/sql/the-price-of-green) | SQL | Hard | 2026-11-11 |
 | [The Ones Who Drifted](./practice/sql/the-ones-who-drifted) | SQL | Hard | 2026-11-11 |
 | [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-11-11 |
 | [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-11-10 |
