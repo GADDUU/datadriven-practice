@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-11-10 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-11-10 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-10 |
-| [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-11-10 |
+| [Not Worth the Wait](./practice/sql/not-worth-the-wait) | SQL | Easy | 2026-11-10 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-11-10 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-11-10 |
 | [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-11-10 |
