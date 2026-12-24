@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-11-11 |
 | [On Their Way Out](./practice/sql/on-their-way-out) | SQL | Easy | 2026-11-11 |
 | [Room for Giants](./practice/sql/room-for-giants) | SQL | Easy | 2026-11-11 |
-| [Top Pattern Matches](./practice/sql/top-pattern-matches) | SQL | Hard | 2026-11-11 |
+| [Enough Small Talk](./practice/sql/enough-small-talk) | SQL | Hard | 2026-11-11 |
 | [The Price of Green](./practice/sql/the-price-of-green) | SQL | Hard | 2026-11-11 |
 | [The Ones Who Drifted](./practice/sql/the-ones-who-drifted) | SQL | Hard | 2026-11-11 |
 | [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-11-11 |
