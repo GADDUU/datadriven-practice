@@ -101,7 +101,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Double Lives](./practice/sql/double-lives) | SQL | Medium | 2026-11-14 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-11-14 |
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-11-14 |
-| [Repos with More Builds Than Commits](./practice/sql/repos-with-more-builds-than-commits) | SQL | Easy | 2026-11-14 |
+| [Keeping Up With Giants](./practice/sql/keeping-up-with-giants) | SQL | Easy | 2026-11-14 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Medium | 2026-11-14 |
 | [Local Weather](./practice/sql/local-weather) | SQL | Hard | 2026-11-13 |
 | [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-11-13 |
