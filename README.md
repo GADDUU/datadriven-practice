@@ -192,7 +192,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-11-09 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-11-09 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
-| [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-11-09 |
+| [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-11-09 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-11-08 |
 | [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2026-11-08 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-11-08 |
