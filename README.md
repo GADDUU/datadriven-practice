@@ -436,7 +436,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-10-22 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-10-22 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-10-22 |
-| [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-10-22 |
+| [Dead Slow](./practice/sql/dead-slow) | SQL | Easy | 2026-10-22 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-10-22 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-10-22 |
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-10-22 |
