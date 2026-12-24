@@ -490,7 +490,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-10-21 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-21 |
 | [Any Sign of Life](./practice/sql/any-sign-of-life) | SQL | Hard | 2026-10-21 |
-| [Custom Message Type Counts](./practice/sql/custom-message-type-counts) | SQL | Medium | 2026-10-21 |
+| [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-10-21 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-10-21 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-21 |
 | [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-20 |
