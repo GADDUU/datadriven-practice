@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-11-22 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-11-22 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
-| [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-11-22 |
+| [The No-Shows](./practice/sql/the-no-shows) | SQL | Easy | 2026-11-22 |
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-11-22 |
 | [The Provinces](./practice/sql/the-provinces) | SQL | Easy | 2026-11-22 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-21 |
