@@ -659,7 +659,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Titles Ending With S](./practice/sql/titles-ending-with-s) | SQL | Easy | 2026-10-01 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-10-01 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-10-01 |
-| [Last Server Activity](./practice/sql/last-server-activity) | SQL | Easy | 2026-10-01 |
+| [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-10-01 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-10-01 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-10-01 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-01 |
