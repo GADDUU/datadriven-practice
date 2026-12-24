@@ -517,7 +517,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-10-19 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-10-19 |
 | [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-10-19 |
-| [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-10-19 |
+| [Shelf Worthy](./practice/sql/shelf-worthy) | SQL | Easy | 2026-10-19 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-10-19 |
 | [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-10-19 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-19 |
