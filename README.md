@@ -458,7 +458,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-10-22 |
 | [The Premium Shelf](./practice/sql/the-premium-shelf) | SQL | Hard | 2026-10-22 |
 | [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-10-22 |
-| [Diverse Shoppers](./practice/sql/diverse-shoppers) | SQL | Easy | 2026-10-22 |
+| [The Wandering Cart](./practice/sql/the-wandering-cart) | SQL | Easy | 2026-10-22 |
 | [The Big Screen Crowd](./practice/sql/the-big-screen-crowd) | SQL | Medium | 2026-10-22 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-22 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-10-22 |
