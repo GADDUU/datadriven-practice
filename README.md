@@ -385,7 +385,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-10-26 |
 | [Price Check](./practice/sql/price-check) | SQL | Medium | 2026-10-26 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-10-26 |
-| [Category Revenue](./practice/sql/category-revenue) | SQL | Medium | 2026-10-26 |
+| [Prime Shelf Space](./practice/sql/prime-shelf-space) | SQL | Medium | 2026-10-26 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-10-26 |
 | [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-10-26 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-10-26 |
