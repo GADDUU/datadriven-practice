@@ -166,7 +166,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-11-10 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-11-10 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-11-10 |
-| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-11-10 |
+| [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-11-10 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-11-10 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-11-10 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-11-10 |
