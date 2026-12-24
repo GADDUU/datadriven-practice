@@ -365,7 +365,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-10-28 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-10-28 |
-| [First Half of Page Views](./practice/sql/first-half-of-page-views) | SQL | Hard | 2026-10-28 |
+| [The First Crossing](./practice/sql/the-first-crossing) | SQL | Hard | 2026-10-28 |
 | [Pecking Order on the Shelf](./practice/sql/pecking-order-on-the-shelf) | SQL | Medium | 2026-10-28 |
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-10-28 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-10-28 |
