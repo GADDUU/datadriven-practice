@@ -508,7 +508,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-20 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-20 |
 | [Unique Visitors](./practice/sql/unique-visitors) | SQL | Medium | 2026-10-20 |
-| [Monthly Active Users per Endpoint](./practice/sql/monthly-active-users-per-endpoint) | SQL | Easy | 2026-10-20 |
+| [Before We Disconnect](./practice/sql/before-we-disconnect) | SQL | Easy | 2026-10-20 |
 | [Thirty Days of Shipping](./practice/sql/thirty-days-of-shipping) | SQL | Medium | 2026-10-20 |
 | [Who We Reached](./practice/sql/who-we-reached) | SQL | Medium | 2026-10-20 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-10-20 |
