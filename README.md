@@ -480,7 +480,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-10-21 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-10-21 |
-| [New User Purchases](./practice/sql/new-user-purchases) | SQL | Easy | 2026-10-21 |
+| [New Money](./practice/sql/new-money) | SQL | Easy | 2026-10-21 |
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-10-21 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-10-21 |
 | [Department Spend Gap](./practice/sql/department-spend-gap) | SQL | Medium | 2026-10-21 |
