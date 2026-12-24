@@ -338,7 +338,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Old Flames of Spring](./practice/sql/old-flames-of-spring) | SQL | Medium | 2026-11-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-01 |
 | [Between Two Extremes](./practice/sql/between-two-extremes) | SQL | Medium | 2026-11-01 |
-| [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-11-01 |
+| [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-11-01 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-01 |
 | [The Cheap Seats](./practice/sql/the-cheap-seats) | SQL | Hard | 2026-11-01 |
 | [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-11-01 |
