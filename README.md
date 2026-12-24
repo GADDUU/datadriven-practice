@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-12-22 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-12-22 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-22 |
-| [Spend and Rank](./practice/sql/spend-and-rank) | SQL | Easy | 2026-12-22 |
+| [Playing Favorites](./practice/sql/playing-favorites) | SQL | Easy | 2026-12-22 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-22 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-22 |
 | [Who Holds a Key](./practice/sql/who-holds-a-key) | SQL | Easy | 2026-12-22 |
