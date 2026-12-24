@@ -376,7 +376,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-27 |
 | [Time Well Spent](./practice/sql/time-well-spent) | SQL | Easy | 2026-10-27 |
 | [Session Duration by Account Status](./practice/sql/session-duration-by-account-status) | SQL | Medium | 2026-10-27 |
-| [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-10-27 |
+| [The Breadwinners](./practice/sql/the-breadwinners) | SQL | Easy | 2026-10-27 |
 | [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-10-27 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-27 |
 | [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-10-27 |
