@@ -354,7 +354,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-30 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [Above the Ceiling](./practice/sql/above-the-ceiling) | SQL | Easy | 2026-10-30 |
-| [Campaign Cost Effectiveness](./practice/sql/campaign-cost-effectiveness) | SQL | Medium | 2026-10-30 |
+| [Worth Another Year](./practice/sql/worth-another-year) | SQL | Medium | 2026-10-30 |
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-10-30 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-10-30 |
 | [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-10-30 |
