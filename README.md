@@ -628,7 +628,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 | [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-10-04 |
 | [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-10-04 |
-| [CPU Utilization Summary](./practice/sql/cpu-utilization-summary) | SQL | Easy | 2026-10-04 |
+| [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-10-02 |
 | [The Long Watch](./practice/sql/the-long-watch) | SQL | Medium | 2026-10-02 |
