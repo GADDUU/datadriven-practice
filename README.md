@@ -360,7 +360,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-10-30 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-10-30 |
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-10-29 |
-| [Endpoint Ranking](./practice/sql/endpoint-ranking) | SQL | Medium | 2026-10-29 |
+| [In No Particular Hurry](./practice/sql/in-no-particular-hurry) | SQL | Medium | 2026-10-29 |
 | [The Name Escapes Me](./practice/sql/the-name-escapes-me) | SQL | Hard | 2026-10-29 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
 | [First Contact](./practice/sql/first-contact) | SQL | Hard | 2026-10-28 |
