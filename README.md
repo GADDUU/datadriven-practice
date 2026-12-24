@@ -501,7 +501,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-10-20 |
 | [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-10-20 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-10-20 |
-| [Tables With Many DQ Failures](./practice/sql/tables-with-many-dq-failures) | SQL | Medium | 2026-10-20 |
+| [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-10-20 |
 | [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-10-20 |
 | [Models With Variable Accuracy](./practice/sql/models-with-variable-accuracy) | SQL | Medium | 2026-10-20 |
 | [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-10-20 |
