@@ -152,7 +152,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-11-10 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-11-10 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-11-10 |
-| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-11-10 |
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-11-10 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-11-10 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-11-10 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-10 |
