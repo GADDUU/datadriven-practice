@@ -421,7 +421,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-10-23 |
 | [Quiet Failures](./practice/sql/quiet-failures) | SQL | Medium | 2026-10-23 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-10-23 |
-| [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-10-23 |
+| [The Bottomless Shelf](./practice/sql/the-bottomless-shelf) | SQL | Medium | 2026-10-23 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-10-23 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-10-23 |
 | [The Year in People](./practice/sql/the-year-in-people) | SQL | Medium | 2026-10-23 |
