@@ -519,7 +519,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-10-19 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-10-19 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-10-19 |
-| [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-10-19 |
+| [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-10-19 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-10-19 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-19 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-19 |
