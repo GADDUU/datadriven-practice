@@ -674,7 +674,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-01 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-10-01 |
 | [Razor Thin Margins](./practice/sql/razor-thin-margins) | SQL | Easy | 2026-10-01 |
-| [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-01 |
+| [The Uncredited Three](./practice/sql/the-uncredited-three) | SQL | Medium | 2026-10-01 |
 | [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-10-01 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-01 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-10-01 |
