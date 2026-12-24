@@ -652,7 +652,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-10-01 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-01 |
 | [Left on the Shelf](./practice/sql/left-on-the-shelf) | SQL | Medium | 2026-10-01 |
-| [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-10-01 |
+| [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-10-01 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-10-01 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-10-01 |
 | [The Year in Review](./practice/sql/the-year-in-review) | SQL | Medium | 2026-10-01 |
