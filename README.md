@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
 | [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-12-18 |
-| [Session Count Distribution](./practice/sql/session-count-distribution) | SQL | Easy | 2026-12-18 |
+| [Old Faces, New Year](./practice/sql/old-faces-new-year) | SQL | Easy | 2026-12-18 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-18 |
 | [Keeping Up With the Fleet](./practice/sql/keeping-up-with-the-fleet) | SQL | Easy | 2026-12-18 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-18 |
