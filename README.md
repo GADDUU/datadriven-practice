@@ -175,7 +175,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-11-10 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-11-10 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-11-10 |
-| [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-11-10 |
+| [Damaged Goods](./practice/sql/damaged-goods) | SQL | Easy | 2026-11-10 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-11-10 |
 | [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-11-10 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-11-10 |
