@@ -148,7 +148,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-11-10 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-11-10 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-11-10 |
-| [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-11-10 |
+| [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-11-10 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-11-10 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-11-10 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-11-10 |
