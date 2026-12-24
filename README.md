@@ -239,7 +239,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-11-06 |
 | [Past the Expiry Date](./practice/sql/past-the-expiry-date) | SQL | Medium | 2026-11-06 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-06 |
-| [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
+| [Captive Audience](./practice/sql/captive-audience) | SQL | Medium | 2026-11-06 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-11-06 |
 | [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-11-06 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-11-06 |
