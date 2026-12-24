@@ -358,7 +358,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Clean Exit](./practice/sql/clean-exit) | SQL | Easy | 2026-10-30 |
 | [What Set It Off](./practice/sql/what-set-it-off) | SQL | Easy | 2026-10-30 |
 | [Never Went Looking](./practice/sql/never-went-looking) | SQL | Medium | 2026-10-30 |
-| [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-10-30 |
+| [After the Desk Goes Dark](./practice/sql/after-the-desk-goes-dark) | SQL | Medium | 2026-10-30 |
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-10-29 |
 | [In No Particular Hurry](./practice/sql/in-no-particular-hurry) | SQL | Medium | 2026-10-29 |
 | [The Name Escapes Me](./practice/sql/the-name-escapes-me) | SQL | Hard | 2026-10-29 |
