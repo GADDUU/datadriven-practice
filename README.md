@@ -331,7 +331,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Cloud Cost Stats by Provider](./practice/sql/cloud-cost-stats-by-provider) | SQL | Hard | 2026-11-01 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-11-01 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-11-01 |
-| [Running Node Pairs](./practice/sql/running-node-pairs) | SQL | Medium | 2026-11-01 |
+| [Running Mates](./practice/sql/running-mates) | SQL | Medium | 2026-11-01 |
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-11-01 |
 | [Last Known Address](./practice/sql/last-known-address) | SQL | Medium | 2026-11-01 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-11-01 |
