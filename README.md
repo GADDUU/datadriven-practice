@@ -416,7 +416,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-10-23 |
 | [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-10-23 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-10-23 |
-| [Response Buckets](./practice/sql/response-buckets) | SQL | Medium | 2026-10-23 |
+| [Fast Enough](./practice/sql/fast-enough) | SQL | Medium | 2026-10-23 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-10-23 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-10-23 |
 | [Quiet Failures](./practice/sql/quiet-failures) | SQL | Medium | 2026-10-23 |
