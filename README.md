@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-17 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-17 |
-| [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-12-17 |
+| [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-17 |
 | [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-12-17 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
 | [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-12-17 |
