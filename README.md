@@ -675,7 +675,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-10-01 |
 | [Profit Tiers](./practice/sql/profit-tiers) | SQL | Easy | 2026-10-01 |
 | [Content by Specific Users](./practice/sql/content-by-specific-users) | SQL | Medium | 2026-10-01 |
-| [Auth Endpoints](./practice/sql/auth-endpoints) | SQL | Easy | 2026-10-01 |
+| [Held at the Door](./practice/sql/held-at-the-door) | SQL | Easy | 2026-10-01 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-10-01 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-10-01 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-01 |
