@@ -246,7 +246,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-06 |
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-11-06 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-11-06 |
-| [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-06 |
+| [No Two Weeks Alike](./practice/sql/no-two-weeks-alike) | SQL | Hard | 2026-11-06 |
 | [The Weekend Shift](./practice/sql/the-weekend-shift) | SQL | Medium | 2026-11-06 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-11-06 |
 | [The Uncredited Hours](./practice/sql/the-uncredited-hours) | SQL | Easy | 2026-11-06 |
