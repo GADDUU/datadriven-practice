@@ -292,7 +292,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Friends in High Places](./practice/sql/friends-in-high-places) | SQL | Medium | 2026-11-05 |
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Medium | 2026-11-05 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-11-04 |
-| [User Sessions on Specific Days](./practice/sql/user-sessions-on-specific-days) | SQL | Easy | 2026-11-04 |
+| [Either Side of Sunday](./practice/sql/either-side-of-sunday) | SQL | Easy | 2026-11-04 |
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-11-04 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-11-04 |
 | [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-11-04 |
