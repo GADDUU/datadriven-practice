@@ -493,7 +493,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Beyond Words and Pictures](./practice/sql/beyond-words-and-pictures) | SQL | Medium | 2026-10-21 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-10-21 |
 | [All Thumbs](./practice/sql/all-thumbs) | SQL | Medium | 2026-10-21 |
-| [Log Levels](./practice/sql/log-levels) | SQL | Easy | 2026-10-20 |
+| [Logged at Full Speed](./practice/sql/logged-at-full-speed) | SQL | Easy | 2026-10-20 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-10-20 |
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-10-20 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-10-20 |
