@@ -228,7 +228,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-11-06 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-11-06 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-11-06 |
-| [Top Cost Categories](./practice/sql/top-cost-categories) | SQL | Medium | 2026-11-06 |
+| [Shared Custody](./practice/sql/shared-custody) | SQL | Medium | 2026-11-06 |
 | [The Ones Worth Paging](./practice/sql/the-ones-worth-paging) | SQL | Easy | 2026-11-06 |
 | [Accounted For](./practice/sql/accounted-for) | SQL | Hard | 2026-11-06 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-11-06 |
