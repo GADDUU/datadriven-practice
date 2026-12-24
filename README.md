@@ -247,7 +247,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-11-06 |
 | [Slow Company](./practice/sql/slow-company) | SQL | Medium | 2026-11-06 |
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-06 |
-| [Event Count on Key Days](./practice/sql/event-count-on-key-days) | SQL | Medium | 2026-11-06 |
+| [The Weekend Shift](./practice/sql/the-weekend-shift) | SQL | Medium | 2026-11-06 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-11-06 |
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-11-06 |
 | [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-11-06 |
