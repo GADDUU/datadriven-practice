@@ -467,7 +467,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Who Left This On](./practice/sql/who-left-this-on) | SQL | Easy | 2026-10-21 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-10-21 |
 | [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-10-21 |
-| [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-10-21 |
+| [Failed Inspection](./practice/sql/failed-inspection) | SQL | Easy | 2026-10-21 |
 | [Showing Its Age](./practice/sql/showing-its-age) | SQL | Easy | 2026-10-21 |
 | [Quiet Territory](./practice/sql/quiet-territory) | SQL | Medium | 2026-10-21 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-21 |
