@@ -318,7 +318,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-11-02 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-11-02 |
 | [Gone to Ground](./practice/sql/gone-to-ground) | SQL | Medium | 2026-11-02 |
-| [First and Last Timeout Per Service](./practice/sql/first-and-last-timeout-per-service) | SQL | Easy | 2026-11-02 |
+| [Assumed Identity](./practice/sql/assumed-identity) | SQL | Easy | 2026-11-02 |
 | [When They Opened](./practice/sql/when-they-opened) | SQL | Medium | 2026-11-02 |
 | [The Ones Still Listening](./practice/sql/the-ones-still-listening) | SQL | Hard | 2026-11-02 |
 | [Signup Season](./practice/sql/signup-season) | SQL | Easy | 2026-11-02 |
