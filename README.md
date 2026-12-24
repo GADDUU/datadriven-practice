@@ -194,7 +194,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-11-09 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-11-08 |
-| [Largest Single Cloud Cost](./practice/sql/largest-single-cloud-cost) | SQL | Medium | 2026-11-08 |
+| [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2026-11-08 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-11-08 |
 | [Both On and Off](./practice/sql/both-on-and-off) | SQL | Easy | 2026-11-08 |
 | [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-11-08 |
