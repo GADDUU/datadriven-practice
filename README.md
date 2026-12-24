@@ -497,7 +497,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-10-20 |
 | [Front of the Store](./practice/sql/front-of-the-store) | SQL | Easy | 2026-10-20 |
 | [Too Popular to Touch](./practice/sql/too-popular-to-touch) | SQL | Medium | 2026-10-20 |
-| [Users Who Clicked Ads](./practice/sql/users-who-clicked-ads) | SQL | Medium | 2026-10-20 |
+| [Still Thinking of You](./practice/sql/still-thinking-of-you) | SQL | Medium | 2026-10-20 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-10-20 |
 | [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-10-20 |
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-10-20 |
