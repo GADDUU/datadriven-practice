@@ -431,7 +431,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-23 |
 | [Fast Company](./practice/sql/fast-company) | SQL | Easy | 2026-10-23 |
 | [The Long Wait](./practice/sql/the-long-wait) | SQL | Easy | 2026-10-23 |
-| [Holiday Promo Campaign Click Year](./practice/sql/holiday-promo-campaign-click-year) | SQL | Medium | 2026-10-23 |
+| [Out of Season](./practice/sql/out-of-season) | SQL | Medium | 2026-10-23 |
 | [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-10-22 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-10-22 |
