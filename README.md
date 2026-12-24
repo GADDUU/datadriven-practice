@@ -274,7 +274,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Medium | 2026-11-05 |
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-05 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-11-05 |
-| [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
+| [The Smartest Machines](./practice/sql/the-smartest-machines) | SQL | Medium | 2026-11-05 |
 | [Still Reading](./practice/sql/still-reading) | SQL | Hard | 2026-11-05 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
 | [The Experimental Years](./practice/sql/the-experimental-years) | SQL | Hard | 2026-11-05 |
