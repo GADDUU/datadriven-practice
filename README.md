@@ -264,7 +264,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-05 |
 | [The Ides of March](./practice/sql/the-ides-of-march) | SQL | Easy | 2026-11-05 |
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-11-05 |
-| [March Revenue by Customer](./practice/sql/march-revenue-by-customer) | SQL | Easy | 2026-11-05 |
+| [The Spoils of March](./practice/sql/the-spoils-of-march) | SQL | Easy | 2026-11-05 |
 | [Back in Stock](./practice/sql/back-in-stock) | SQL | Easy | 2026-11-05 |
 | [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-11-05 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Hard | 2026-11-05 |
