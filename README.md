@@ -646,7 +646,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-10-02 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-10-02 |
 | [The Blast Radius](./practice/sql/the-blast-radius) | SQL | Hard | 2026-10-02 |
-| [Timeout Warning Logs](./practice/sql/timeout-warning-logs) | SQL | Medium | 2026-10-02 |
+| [Let Off Easy](./practice/sql/let-off-easy) | SQL | Medium | 2026-10-02 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-10-01 |
 | [The Seventh Letter](./practice/sql/the-seventh-letter) | SQL | Medium | 2026-10-01 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-10-01 |
