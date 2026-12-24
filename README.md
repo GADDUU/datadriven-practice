@@ -398,7 +398,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-10-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-10-25 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-10-25 |
-| [Top Spender](./practice/sql/top-spender) | SQL | Medium | 2026-10-25 |
+| [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-10-25 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-10-25 |
 | [The Faithful Few](./practice/sql/the-faithful-few) | SQL | Hard | 2026-10-25 |
 | [Left on Read](./practice/sql/left-on-read) | SQL | Hard | 2026-10-25 |
