@@ -258,7 +258,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-11-05 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-11-05 |
 | [Platform Team Mobile Flags](./practice/sql/platform-team-mobile-flags) | SQL | Easy | 2026-11-05 |
-| [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-11-05 |
+| [Paying for Attention](./practice/sql/paying-for-attention) | SQL | Easy | 2026-11-05 |
 | [The Shape of the Year](./practice/sql/the-shape-of-the-year) | SQL | Medium | 2026-11-05 |
 | [High Season](./practice/sql/high-season) | SQL | Easy | 2026-11-05 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-11-05 |
