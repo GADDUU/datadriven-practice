@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-11-10 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-11-10 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-11-10 |
-| [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-11-10 |
+| [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-11-10 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-11-10 |
 | [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-11-10 |
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-11-10 |
