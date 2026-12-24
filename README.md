@@ -189,7 +189,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-11-09 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-11-09 |
-| [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-11-09 |
+| [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-11-09 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-11-09 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
 | [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-11-09 |
