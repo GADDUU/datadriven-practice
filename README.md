@@ -252,7 +252,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-11-06 |
 | [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-11-06 |
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Hard | 2026-11-06 |
-| [Average Response Time by Hour](./practice/sql/average-response-time-by-hour) | SQL | Easy | 2026-11-06 |
+| [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-11-06 |
 | [Non-Draft Content](./practice/sql/non-draft-content) | SQL | Easy | 2026-11-05 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-11-05 |
 | [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-11-05 |
