@@ -51,7 +51,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Return on Patience](./practice/sql/return-on-patience) | SQL | Easy | 2026-12-17 |
 | [Gathering Clouds](./practice/sql/gathering-clouds) | SQL | Medium | 2026-12-17 |
 | [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-12-17 |
-| [Where in the World Are Our Customers?](./practice/sql/where-in-the-world-are-our-customers) | SQL | Medium | 2026-12-17 |
+| [Home Crowd](./practice/sql/home-crowd) | SQL | Medium | 2026-12-17 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-16 |
 | [The Upgrade Divide](./practice/sql/the-upgrade-divide) | SQL | Hard | 2026-12-16 |
 | [Picture of Health](./practice/sql/picture-of-health) | SQL | Hard | 2026-12-16 |
