@@ -222,7 +222,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-11-07 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-11-07 |
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-11-07 |
-| [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-11-06 |
+| [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-11-06 |
 | [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-11-06 |
 | [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-11-06 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-11-06 |
