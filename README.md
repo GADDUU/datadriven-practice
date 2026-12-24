@@ -271,7 +271,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Closing the Books](./practice/sql/closing-the-books) | SQL | Easy | 2026-11-05 |
 | [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-11-05 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-11-05 |
-| [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Medium | 2026-11-05 |
+| [Rich Enough to Be Seen](./practice/sql/rich-enough-to-be-seen) | SQL | Medium | 2026-11-05 |
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-05 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-11-05 |
 | [The Smartest Machines](./practice/sql/the-smartest-machines) | SQL | Medium | 2026-11-05 |
