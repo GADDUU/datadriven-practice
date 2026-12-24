@@ -278,7 +278,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-11-05 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
 | [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-11-05 |
-| [Annual Pipeline Failures](./practice/sql/annual-pipeline-failures) | SQL | Medium | 2026-11-05 |
+| [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-05 |
 | [Services With Most Error Occurrences](./practice/sql/services-with-most-error-occurrences) | SQL | Medium | 2026-11-05 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-11-05 |
