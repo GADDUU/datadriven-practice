@@ -451,7 +451,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-22 |
 | [A Phone by Any Name](./practice/sql/a-phone-by-any-name) | SQL | Medium | 2026-10-22 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-22 |
-| [Single Service Owners](./practice/sql/single-service-owners) | SQL | Medium | 2026-10-22 |
+| [Nowhere Else to Run](./practice/sql/nowhere-else-to-run) | SQL | Medium | 2026-10-22 |
 | [Same Old Buzz](./practice/sql/same-old-buzz) | SQL | Easy | 2026-10-22 |
 | [The Ones Who Carry Us](./practice/sql/the-ones-who-carry-us) | SQL | Hard | 2026-10-22 |
 | [Happy Enough](./practice/sql/happy-enough) | SQL | Easy | 2026-10-22 |
