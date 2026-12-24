@@ -661,7 +661,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-10-01 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-10-01 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-10-01 |
-| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-10-01 |
+| [Leaving So Soon](./practice/sql/leaving-so-soon) | SQL | Easy | 2026-10-01 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-01 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-01 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-01 |
