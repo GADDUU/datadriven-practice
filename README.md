@@ -612,7 +612,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-06 |
 | [The Usual Fixers](./practice/sql/the-usual-fixers) | SQL | Easy | 2026-10-05 |
-| [Cloud Bill](./practice/sql/cloud-bill) | SQL | Easy | 2026-10-05 |
+| [On Whose Account](./practice/sql/on-whose-account) | SQL | Easy | 2026-10-05 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-10-05 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-05 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-05 |
