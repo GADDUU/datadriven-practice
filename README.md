@@ -159,7 +159,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-11-10 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-11-10 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-11-10 |
-| [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-11-10 |
+| [Under Another Name](./practice/sql/under-another-name) | SQL | Easy | 2026-11-10 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-11-10 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-10 |
 | [Not Worth the Wait](./practice/sql/not-worth-the-wait) | SQL | Easy | 2026-11-10 |
