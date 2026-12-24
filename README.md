@@ -144,7 +144,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones Who Drifted](./practice/sql/the-ones-who-drifted) | SQL | Hard | 2026-11-11 |
 | [No Hands on Deck](./practice/sql/no-hands-on-deck) | SQL | Hard | 2026-11-11 |
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-11-10 |
-| [High Volume Batch Jobs](./practice/sql/high-volume-batch-jobs) | SQL | Medium | 2026-11-10 |
+| [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-11-10 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-11-10 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-11-10 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-11-10 |
