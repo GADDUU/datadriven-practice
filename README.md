@@ -103,7 +103,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Three's a Crowd](./practice/sql/three-s-a-crowd) | SQL | Easy | 2026-11-14 |
 | [Repos with More Builds Than Commits](./practice/sql/repos-with-more-builds-than-commits) | SQL | Easy | 2026-11-14 |
 | [Two Names, One Campaign](./practice/sql/two-names-one-campaign) | SQL | Medium | 2026-11-14 |
-| [Cost Density Extremes](./practice/sql/cost-density-extremes) | SQL | Hard | 2026-11-13 |
+| [Local Weather](./practice/sql/local-weather) | SQL | Hard | 2026-11-13 |
 | [User Spend Audit](./practice/sql/user-spend-audit) | SQL | Medium | 2026-11-13 |
 | [Users Outperforming Control](./practice/sql/users-outperforming-control) | SQL | Hard | 2026-11-13 |
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-11-13 |
