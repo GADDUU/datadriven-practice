@@ -130,7 +130,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-11-11 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-11 |
 | [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-11-11 |
-| [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-11-11 |
+| [Moving the Merchandise](./practice/sql/moving-the-merchandise) | SQL | Medium | 2026-11-11 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-11-11 |
 | [Dead Weight](./practice/sql/dead-weight) | SQL | Easy | 2026-11-11 |
 | [Mood Swings at Work](./practice/sql/mood-swings-at-work) | SQL | Easy | 2026-11-11 |
