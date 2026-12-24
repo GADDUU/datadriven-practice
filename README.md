@@ -160,7 +160,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-11-10 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-11-10 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-11-10 |
-| [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-11-10 |
+| [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-11-10 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-10 |
 | [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-11-10 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-11-10 |
