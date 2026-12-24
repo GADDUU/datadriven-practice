@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-17 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-17 |
 | [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-12-17 |
-| [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
+| [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-12-17 |
 | [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-12-17 |
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-12-17 |
 | [Return on Patience](./practice/sql/return-on-patience) | SQL | Easy | 2026-12-17 |
