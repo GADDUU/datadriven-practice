@@ -300,7 +300,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-11-04 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-11-04 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-11-04 |
-| [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-11-04 |
+| [Growing Pains](./practice/sql/growing-pains) | SQL | Easy | 2026-11-04 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [The Searching Kind](./practice/sql/the-searching-kind) | SQL | Medium | 2026-11-03 |
