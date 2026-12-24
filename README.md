@@ -389,7 +389,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-10-26 |
 | [The Green Light](./practice/sql/the-green-light) | SQL | Medium | 2026-10-26 |
 | [Where The Rows Go](./practice/sql/where-the-rows-go) | SQL | Hard | 2026-10-26 |
-| [Unreviewed Models](./practice/sql/unreviewed-models) | SQL | Medium | 2026-10-26 |
+| [A Good Day to Learn](./practice/sql/a-good-day-to-learn) | SQL | Medium | 2026-10-26 |
 | [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-10-26 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-10-26 |
 | [Before the Update](./practice/sql/before-the-update) | SQL | Medium | 2026-10-26 |
