@@ -187,7 +187,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-11-09 |
 | [Where the Exports Land](./practice/sql/where-the-exports-land) | SQL | Medium | 2026-11-09 |
 | [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-11-09 |
-| [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
+| [Made You Look](./practice/sql/made-you-look) | SQL | Easy | 2026-11-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-11-09 |
 | [The Long Stay](./practice/sql/the-long-stay) | SQL | Medium | 2026-11-09 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-11-09 |
