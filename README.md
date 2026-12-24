@@ -168,7 +168,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-11-10 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-11-10 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-11-10 |
-| [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-11-10 |
+| [Out of Five Stars](./practice/sql/out-of-five-stars) | SQL | Medium | 2026-11-10 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-11-10 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-11-10 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-11-10 |
