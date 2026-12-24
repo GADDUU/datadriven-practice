@@ -237,7 +237,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-11-06 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Hard | 2026-11-06 |
 | [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-11-06 |
-| [API Token Churn Rate](./practice/sql/api-token-churn-rate) | SQL | Medium | 2026-11-06 |
+| [Past the Expiry Date](./practice/sql/past-the-expiry-date) | SQL | Medium | 2026-11-06 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-06 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-11-06 |

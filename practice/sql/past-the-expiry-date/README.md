@@ -1,8 +1,8 @@
-# API Token Churn Rate
+# Past the Expiry Date
 
-*Tokens come and go. What's the turnover?*
+*Somebody gave out keys for life*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/api_token_churn_rate)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/past_the_expiry_date)
 
 ## How it went
 
