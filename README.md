@@ -197,7 +197,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2026-11-08 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-11-08 |
 | [Both On and Off](./practice/sql/both-on-and-off) | SQL | Easy | 2026-11-08 |
-| [Lowest Latency per Service](./practice/sql/lowest-latency-per-service) | SQL | Easy | 2026-11-08 |
+| [Peak Condition](./practice/sql/peak-condition) | SQL | Easy | 2026-11-08 |
 | [The Fleet at Large](./practice/sql/the-fleet-at-large) | SQL | Easy | 2026-11-08 |
 | [Off the Shelf](./practice/sql/off-the-shelf) | SQL | Easy | 2026-11-08 |
 | [Status Symbols](./practice/sql/status-symbols) | SQL | Medium | 2026-11-08 |
