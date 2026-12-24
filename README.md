@@ -165,7 +165,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Slow Failures](./practice/sql/slow-failures) | SQL | Easy | 2026-11-10 |
 | [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-11-10 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-11-10 |
-| [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-11-10 |
+| [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-11-10 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-11-10 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-11-10 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-11-10 |
