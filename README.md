@@ -472,7 +472,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Region by Order Volume](./practice/sql/top-region-by-order-volume) | SQL | Medium | 2026-10-21 |
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-21 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-10-21 |
-| [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-10-21 |
+| [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-10-21 |
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-10-21 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-21 |
 | [The Usual Reviewers](./practice/sql/the-usual-reviewers) | SQL | Hard | 2026-10-21 |
