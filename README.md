@@ -406,7 +406,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Noise Floor](./practice/sql/the-noise-floor) | SQL | Hard | 2026-10-23 |
 | [The Performance Review](./practice/sql/the-performance-review) | SQL | Easy | 2026-10-23 |
 | [The Undone](./practice/sql/the-undone) | SQL | Medium | 2026-10-23 |
-| [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-10-23 |
+| [Heavy Traffic](./practice/sql/heavy-traffic) | SQL | Medium | 2026-10-23 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-10-23 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-10-23 |
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-10-23 |
