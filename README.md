@@ -133,7 +133,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Workers Earning Above Department Average](./practice/sql/workers-earning-above-department-average) | SQL | Medium | 2026-11-11 |
 | [The Loudest Threads](./practice/sql/the-loudest-threads) | SQL | Easy | 2026-11-11 |
 | [Dead Weight](./practice/sql/dead-weight) | SQL | Easy | 2026-11-11 |
-| [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-11-11 |
+| [Mood Swings at Work](./practice/sql/mood-swings-at-work) | SQL | Easy | 2026-11-11 |
 | [The Heavy Hitters](./practice/sql/the-heavy-hitters) | SQL | Medium | 2026-11-11 |
 | [Shelf Esteem](./practice/sql/shelf-esteem) | SQL | Easy | 2026-11-11 |
 | [High-Traffic Endpoints in February](./practice/sql/high-traffic-endpoints-in-february) | SQL | Medium | 2026-11-11 |
