@@ -179,7 +179,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-11-10 |
 | [Pictures from the Edge](./practice/sql/pictures-from-the-edge) | SQL | Easy | 2026-11-10 |
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-11-10 |
-| [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-11-10 |
+| [The Big Spenders](./practice/sql/the-big-spenders) | SQL | Medium | 2026-11-10 |
 | [Breaking Ground](./practice/sql/breaking-ground) | SQL | Easy | 2026-11-10 |
 | [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-11-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-11-10 |
