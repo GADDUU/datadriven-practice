@@ -153,7 +153,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-11-10 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-11-10 |
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-11-10 |
-| [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-11-10 |
+| [Still Searching](./practice/sql/still-searching) | SQL | Easy | 2026-11-10 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-11-10 |
 | [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-11-10 |
