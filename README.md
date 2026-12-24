@@ -425,7 +425,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-10-23 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-10-23 |
 | [The Year in People](./practice/sql/the-year-in-people) | SQL | Medium | 2026-10-23 |
-| [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Hard | 2026-10-23 |
+| [No Credit Given](./practice/sql/no-credit-given) | SQL | Hard | 2026-10-23 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-10-23 |
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-10-23 |
 | [The Price of Fame](./practice/sql/the-price-of-fame) | SQL | Easy | 2026-10-23 |
