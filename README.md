@@ -409,7 +409,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Endpoint Performance Report](./practice/sql/endpoint-performance-report) | SQL | Medium | 2026-10-23 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-10-23 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-10-23 |
-| [Service Reliability Tiers](./practice/sql/service-reliability-tiers) | SQL | Hard | 2026-10-23 |
+| [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-10-23 |
 | [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-10-23 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-10-23 |
 | [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-10-23 |
