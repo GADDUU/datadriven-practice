@@ -272,7 +272,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-11-05 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-11-05 |
 | [Product Revenue Ranking](./practice/sql/product-revenue-ranking) | SQL | Medium | 2026-11-05 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-05 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-05 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-11-05 |
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-11-05 |
