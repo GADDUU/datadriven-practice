@@ -503,7 +503,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-10-20 |
 | [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-10-20 |
 | [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-10-20 |
-| [Models With Variable Accuracy](./practice/sql/models-with-variable-accuracy) | SQL | Medium | 2026-10-20 |
+| [Back From Retraining](./practice/sql/back-from-retraining) | SQL | Medium | 2026-10-20 |
 | [Room to Land](./practice/sql/room-to-land) | SQL | Easy | 2026-10-20 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-10-20 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-10-20 |
