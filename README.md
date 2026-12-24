@@ -535,7 +535,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Read the Manual](./practice/sql/read-the-manual) | SQL | Medium | 2026-10-18 |
 | [The Bargain Aisle](./practice/sql/the-bargain-aisle) | SQL | Easy | 2026-10-18 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-10-18 |
-| [Average Node CPU by Region](./practice/sql/average-node-cpu-by-region) | SQL | Easy | 2026-10-18 |
+| [Critical Company](./practice/sql/critical-company) | SQL | Easy | 2026-10-18 |
 | [Behind Every Page](./practice/sql/behind-every-page) | SQL | Easy | 2026-10-18 |
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-10-18 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-18 |
