@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-12-18 |
 | [Session Count Distribution](./practice/sql/session-count-distribution) | SQL | Easy | 2026-12-18 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-18 |
-| [Latency Gap to 10th Fastest](./practice/sql/latency-gap-to-10th-fastest) | SQL | Easy | 2026-12-18 |
+| [Keeping Up With the Fleet](./practice/sql/keeping-up-with-the-fleet) | SQL | Easy | 2026-12-18 |
 | [Keys That Never Die](./practice/sql/keys-that-never-die) | SQL | Easy | 2026-12-18 |
 | [Room of Their Own](./practice/sql/room-of-their-own) | SQL | Medium | 2026-12-18 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-18 |
