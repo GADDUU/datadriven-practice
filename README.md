@@ -163,7 +163,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-11-10 |
 | [The Annual Review](./practice/sql/the-annual-review) | SQL | Easy | 2026-11-10 |
 | [Not Worth the Wait](./practice/sql/not-worth-the-wait) | SQL | Easy | 2026-11-10 |
-| [The Ad Ledger](./practice/sql/the-ad-ledger) | SQL | Easy | 2026-11-10 |
+| [Closing Out Spring](./practice/sql/closing-out-spring) | SQL | Easy | 2026-11-10 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-11-10 |
 | [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-11-10 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-11-10 |
