@@ -447,7 +447,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Something to Say](./practice/sql/something-to-say) | SQL | Easy | 2026-10-22 |
 | [Short Staffed](./practice/sql/short-staffed) | SQL | Hard | 2026-10-22 |
 | [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-10-22 |
-| [Largest A/B Test by Participants](./practice/sql/largest-a-b-test-by-participants) | SQL | Medium | 2026-10-22 |
+| [The Unwitting Crowd](./practice/sql/the-unwitting-crowd) | SQL | Medium | 2026-10-22 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-22 |
 | [A Phone by Any Name](./practice/sql/a-phone-by-any-name) | SQL | Medium | 2026-10-22 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-10-22 |
