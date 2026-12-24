@@ -516,7 +516,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-10-19 |
 | [Past the Red Line](./practice/sql/past-the-red-line) | SQL | Medium | 2026-10-19 |
 | [Noisy Endpoints](./practice/sql/noisy-endpoints) | SQL | Medium | 2026-10-19 |
-| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-10-19 |
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-10-19 |
 | [Popular Categories](./practice/sql/popular-categories) | SQL | Easy | 2026-10-19 |
 | [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-10-19 |
 | [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-10-19 |
