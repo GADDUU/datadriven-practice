@@ -296,7 +296,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-11-04 |
 | [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-11-04 |
 | [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-11-04 |
-| [Regions by Alert Volume](./practice/sql/regions-by-alert-volume) | SQL | Easy | 2026-11-04 |
+| [Wherever It Rings](./practice/sql/wherever-it-rings) | SQL | Easy | 2026-11-04 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-11-04 |
 | [The Loudest Machines](./practice/sql/the-loudest-machines) | SQL | Easy | 2026-11-04 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-11-04 |
