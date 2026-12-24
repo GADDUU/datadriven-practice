@@ -315,7 +315,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
 | [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-11-02 |
 | [Fresh Ink](./practice/sql/fresh-ink) | SQL | Medium | 2026-11-02 |
-| [Rush Hour API Latency](./practice/sql/rush-hour-api-latency) | SQL | Medium | 2026-11-02 |
+| [The Long Afternoon](./practice/sql/the-long-afternoon) | SQL | Medium | 2026-11-02 |
 | [The Sweet Spot](./practice/sql/the-sweet-spot) | SQL | Medium | 2026-11-02 |
 | [Gone to Ground](./practice/sql/gone-to-ground) | SQL | Medium | 2026-11-02 |
 | [Assumed Identity](./practice/sql/assumed-identity) | SQL | Easy | 2026-11-02 |
