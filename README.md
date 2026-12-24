@@ -285,7 +285,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Company They Keep](./practice/sql/the-company-they-keep) | SQL | Hard | 2026-11-05 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-05 |
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-11-05 |
-| [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-11-05 |
+| [Before They Go](./practice/sql/before-they-go) | SQL | Easy | 2026-11-05 |
 | [The February Offer](./practice/sql/the-february-offer) | SQL | Easy | 2026-11-05 |
 | [Workers of Their Own](./practice/sql/workers-of-their-own) | SQL | Easy | 2026-11-05 |
 | [Where Everyone Stands](./practice/sql/where-everyone-stands) | SQL | Easy | 2026-11-05 |
