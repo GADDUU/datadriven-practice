@@ -221,7 +221,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-11-07 |
 | [Saw It Through](./practice/sql/saw-it-through) | SQL | Medium | 2026-11-07 |
 | [Seen or Ignored](./practice/sql/seen-or-ignored) | SQL | Medium | 2026-11-07 |
-| [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-11-07 |
+| [Before the Cleaners Come](./practice/sql/before-the-cleaners-come) | SQL | Easy | 2026-11-07 |
 | [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-11-06 |
 | [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-11-06 |
 | [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-11-06 |
