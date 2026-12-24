@@ -310,7 +310,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-11-03 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-03 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-11-03 |
-| [Top Batch Job Under Priority 1](./practice/sql/top-batch-job-under-priority-1) | SQL | Medium | 2026-11-03 |
+| [Close to the Crown](./practice/sql/close-to-the-crown) | SQL | Medium | 2026-11-03 |
 | [The Loudest Failures](./practice/sql/the-loudest-failures) | SQL | Medium | 2026-11-03 |
 | [Earning Their Keep](./practice/sql/earning-their-keep) | SQL | Hard | 2026-11-03 |
 | [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-11-02 |
