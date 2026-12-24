@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-11-19 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-11-19 |
 | [Who Moved the Needle](./practice/sql/who-moved-the-needle) | SQL | Medium | 2026-11-19 |
-| [The Notification Lifecycle](./practice/sql/the-notification-lifecycle) | SQL | Medium | 2026-11-19 |
+| [Swiped Away](./practice/sql/swiped-away) | SQL | Medium | 2026-11-19 |
 | [The Heavy Lifters](./practice/sql/the-heavy-lifters) | SQL | Hard | 2026-11-19 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-11-19 |
 | [Second Thoughts](./practice/sql/second-thoughts) | SQL | Medium | 2026-11-19 |
