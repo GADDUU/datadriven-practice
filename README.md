@@ -255,7 +255,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-11-06 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-11-05 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-11-05 |
-| [Views by Specific Users](./practice/sql/views-by-specific-users) | SQL | Easy | 2026-11-05 |
+| [An Unlikely Audience](./practice/sql/an-unlikely-audience) | SQL | Easy | 2026-11-05 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-11-05 |
 | [Cleared for Launch](./practice/sql/cleared-for-launch) | SQL | Easy | 2026-11-05 |
 | [Paying for Attention](./practice/sql/paying-for-attention) | SQL | Easy | 2026-11-05 |
