@@ -266,7 +266,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Both Arms of the Trial](./practice/sql/both-arms-of-the-trial) | SQL | Easy | 2026-11-05 |
 | [The Spoils of March](./practice/sql/the-spoils-of-march) | SQL | Easy | 2026-11-05 |
 | [Back in Stock](./practice/sql/back-in-stock) | SQL | Easy | 2026-11-05 |
-| [Active User Revenue for April](./practice/sql/active-user-revenue-for-april) | SQL | Easy | 2026-11-05 |
+| [The Ones Who Stayed](./practice/sql/the-ones-who-stayed) | SQL | Easy | 2026-11-05 |
 | [The Proving Ground](./practice/sql/the-proving-ground) | SQL | Hard | 2026-11-05 |
 | [Closing the Books](./practice/sql/closing-the-books) | SQL | Easy | 2026-11-05 |
 | [Left Blank](./practice/sql/left-blank) | SQL | Easy | 2026-11-05 |
