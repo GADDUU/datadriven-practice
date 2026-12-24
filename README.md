@@ -186,7 +186,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-11-09 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-11-09 |
 | [Where the Exports Land](./practice/sql/where-the-exports-land) | SQL | Medium | 2026-11-09 |
-| [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-11-09 |
+| [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-11-09 |
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-11-09 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-11-09 |
