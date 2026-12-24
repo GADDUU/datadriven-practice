@@ -277,7 +277,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
 | [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-11-05 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
-| [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-11-05 |
+| [The Experimental Years](./practice/sql/the-experimental-years) | SQL | Hard | 2026-11-05 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-05 |
 | [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-11-05 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
