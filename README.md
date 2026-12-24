@@ -305,7 +305,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [The Searching Kind](./practice/sql/the-searching-kind) | SQL | Medium | 2026-11-03 |
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Hard | 2026-11-03 |
-| [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-11-03 |
+| [The Better Half](./practice/sql/the-better-half) | SQL | Medium | 2026-11-03 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-03 |
 | [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-11-03 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-03 |
