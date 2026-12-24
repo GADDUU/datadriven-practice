@@ -275,7 +275,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-05 |
 | [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-11-05 |
 | [First and Last Peak Accuracy Dates](./practice/sql/first-and-last-peak-accuracy-dates) | SQL | Medium | 2026-11-05 |
-| [The Engagement Curve](./practice/sql/the-engagement-curve) | SQL | Hard | 2026-11-05 |
+| [Still Reading](./practice/sql/still-reading) | SQL | Hard | 2026-11-05 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
 | [The Experimental Years](./practice/sql/the-experimental-years) | SQL | Hard | 2026-11-05 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-05 |
