@@ -307,7 +307,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Hard | 2026-11-03 |
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-11-03 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-03 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-11-03 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-11-03 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-03 |
 | [The Silent Probe](./practice/sql/the-silent-probe) | SQL | Hard | 2026-11-03 |
 | [Close to the Crown](./practice/sql/close-to-the-crown) | SQL | Medium | 2026-11-03 |
