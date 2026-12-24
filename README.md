@@ -126,7 +126,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Still Climbing](./practice/sql/still-climbing) | SQL | Hard | 2026-11-11 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-11-11 |
 | [Seen and Unseen](./practice/sql/seen-and-unseen) | SQL | Medium | 2026-11-11 |
-| [Keyword-Based User Search](./practice/sql/keyword-based-user-search) | SQL | Medium | 2026-11-11 |
+| [Accessories Not Included](./practice/sql/accessories-not-included) | SQL | Medium | 2026-11-11 |
 | [Endless Scroll](./practice/sql/endless-scroll) | SQL | Medium | 2026-11-11 |
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-11-11 |
 | [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-11-11 |
