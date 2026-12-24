@@ -481,7 +481,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
 | [Loved or Sold](./practice/sql/loved-or-sold) | SQL | Easy | 2026-10-21 |
 | [New Money](./practice/sql/new-money) | SQL | Easy | 2026-10-21 |
-| [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-10-21 |
+| [We Saw You Looking](./practice/sql/we-saw-you-looking) | SQL | Medium | 2026-10-21 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-10-21 |
 | [Rival Receipts](./practice/sql/rival-receipts) | SQL | Medium | 2026-10-21 |
 | [The Ones Who Stay](./practice/sql/the-ones-who-stay) | SQL | Medium | 2026-10-21 |
