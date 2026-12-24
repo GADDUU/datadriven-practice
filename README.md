@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-17 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-17 |
 | [Sky High Charges](./practice/sql/sky-high-charges) | SQL | Medium | 2026-12-17 |
-| [Session Rank](./practice/sql/session-rank) | SQL | Medium | 2026-12-17 |
+| [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2026-12-17 |
 | [Blast Radius](./practice/sql/blast-radius) | SQL | Hard | 2026-12-17 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-17 |
