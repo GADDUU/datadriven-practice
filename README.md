@@ -524,7 +524,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-19 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-10-19 |
 | [The Wrong Month](./practice/sql/the-wrong-month) | SQL | Medium | 2026-10-19 |
-| [Highest Throughput Pipelines](./practice/sql/highest-throughput-pipelines) | SQL | Medium | 2026-10-19 |
+| [Brace for the Big One](./practice/sql/brace-for-the-big-one) | SQL | Medium | 2026-10-19 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-19 |
 | [Unclaimed Territory](./practice/sql/unclaimed-territory) | SQL | Medium | 2026-10-19 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-10-19 |
