@@ -249,7 +249,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Weekly Transaction Volume](./practice/sql/weekly-transaction-volume) | SQL | Hard | 2026-11-06 |
 | [The Weekend Shift](./practice/sql/the-weekend-shift) | SQL | Medium | 2026-11-06 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-11-06 |
-| [Content Mix](./practice/sql/content-mix) | SQL | Easy | 2026-11-06 |
+| [The Uncredited Hours](./practice/sql/the-uncredited-hours) | SQL | Easy | 2026-11-06 |
 | [Before the Alarm](./practice/sql/before-the-alarm) | SQL | Hard | 2026-11-06 |
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Hard | 2026-11-06 |
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-11-06 |
