@@ -653,7 +653,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-01 |
 | [Products Without Sales](./practice/sql/products-without-sales) | SQL | Medium | 2026-10-01 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-10-01 |
-| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-10-01 |
+| [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-10-01 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-10-01 |
 | [Content Published in 2026](./practice/sql/content-published-in-year) | SQL | Medium | 2026-10-01 |
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-01 |
