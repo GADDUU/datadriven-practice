@@ -475,7 +475,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Deployed Models by Framework](./practice/sql/deployed-models-by-framework) | SQL | Medium | 2026-10-21 |
 | [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-10-21 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-21 |
-| [Super Reviewers](./practice/sql/super-reviewers) | SQL | Hard | 2026-10-21 |
+| [The Usual Reviewers](./practice/sql/the-usual-reviewers) | SQL | Hard | 2026-10-21 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-10-21 |
 | [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-10-21 |
 | [Double Take](./practice/sql/double-take) | SQL | Medium | 2026-10-21 |
