@@ -280,7 +280,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Experimental Years](./practice/sql/the-experimental-years) | SQL | Hard | 2026-11-05 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-05 |
 | [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-11-05 |
-| [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
+| [Missing Persons](./practice/sql/missing-persons) | SQL | Medium | 2026-11-05 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-11-05 |
 | [The Company They Keep](./practice/sql/the-company-they-keep) | SQL | Hard | 2026-11-05 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-05 |
