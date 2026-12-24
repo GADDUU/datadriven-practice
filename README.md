@@ -379,7 +379,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-10-27 |
 | [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-10-27 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-10-27 |
-| [High Engagement Pages](./practice/sql/high-engagement-pages) | SQL | Medium | 2026-10-27 |
+| [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-10-27 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-10-27 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-27 |
 | [Loyalty's Double Tap](./practice/sql/loyalty-s-double-tap) | SQL | Hard | 2026-10-26 |
