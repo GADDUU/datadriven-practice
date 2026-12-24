@@ -412,7 +412,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Slow Pulse](./practice/sql/slow-pulse) | SQL | Hard | 2026-10-23 |
 | [Where Trouble Lives](./practice/sql/where-trouble-lives) | SQL | Easy | 2026-10-23 |
 | [Where the Signal Drops](./practice/sql/where-the-signal-drops) | SQL | Medium | 2026-10-23 |
-| [Log Priority](./practice/sql/log-priority) | SQL | Medium | 2026-10-23 |
+| [Cause for Alarm](./practice/sql/cause-for-alarm) | SQL | Medium | 2026-10-23 |
 | [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-10-23 |
 | [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-10-23 |
 | [Where the Noise Lives](./practice/sql/where-the-noise-lives) | SQL | Medium | 2026-10-23 |
