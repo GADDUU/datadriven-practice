@@ -205,7 +205,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-11-07 |
 | [Outranked, Not Outearned](./practice/sql/outranked-not-outearned) | SQL | Medium | 2026-11-07 |
-| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-11-07 |
+| [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-11-07 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-07 |
 | [Facing Pages](./practice/sql/facing-pages) | SQL | Hard | 2026-11-07 |
 | [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-11-07 |
