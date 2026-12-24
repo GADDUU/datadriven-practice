@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Gone by February](./practice/sql/gone-by-february) | SQL | Medium | 2026-12-18 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
 | [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
-| [Creator Favorite Content Type](./practice/sql/creator-favorite-content-type) | SQL | Easy | 2026-12-18 |
+| [Known For One Thing](./practice/sql/known-for-one-thing) | SQL | Easy | 2026-12-18 |
 | [Old Faces, New Year](./practice/sql/old-faces-new-year) | SQL | Easy | 2026-12-18 |
 | [The Loudest Neighbor](./practice/sql/the-loudest-neighbor) | SQL | Easy | 2026-12-18 |
 | [Keeping Up With the Fleet](./practice/sql/keeping-up-with-the-fleet) | SQL | Easy | 2026-12-18 |
