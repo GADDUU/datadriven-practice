@@ -627,7 +627,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-05 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 | [We'll Be in Touch](./practice/sql/we-ll-be-in-touch) | SQL | Medium | 2026-10-04 |
-| [Unmatched Deploy Services](./practice/sql/unmatched-deploy-services) | SQL | Medium | 2026-10-04 |
+| [Suspiciously Quiet](./practice/sql/suspiciously-quiet) | SQL | Medium | 2026-10-04 |
 | [Idle Hands](./practice/sql/idle-hands) | SQL | Easy | 2026-10-04 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
 | [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-10-02 |
