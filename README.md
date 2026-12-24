@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Regions by High CPU Nodes](./practice/sql/top-regions-by-high-cpu-nodes) | SQL | Easy | 2026-11-22 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-11-22 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-11-22 |
-| [Top Recent Sellers](./practice/sql/top-recent-sellers) | SQL | Medium | 2026-11-22 |
+| [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-11-22 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
 | [Idle Team Members](./practice/sql/idle-team-members) | SQL | Easy | 2026-11-22 |
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-11-22 |
