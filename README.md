@@ -150,7 +150,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-11-10 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-11-10 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-11-10 |
-| [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-11-10 |
+| [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-11-10 |
 | [Where The Lights Stay On](./practice/sql/where-the-lights-stay-on) | SQL | Easy | 2026-11-10 |
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-11-10 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-11-10 |
