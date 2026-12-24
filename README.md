@@ -233,7 +233,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Accounted For](./practice/sql/accounted-for) | SQL | Hard | 2026-11-06 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-11-06 |
 | [Lost Connection](./practice/sql/lost-connection) | SQL | Hard | 2026-11-06 |
-| [Month With Fewest Deploys](./practice/sql/month-with-fewest-deploys) | SQL | Medium | 2026-11-06 |
+| [The Big Freeze](./practice/sql/the-big-freeze) | SQL | Medium | 2026-11-06 |
 | [Creative Differences](./practice/sql/creative-differences) | SQL | Hard | 2026-11-06 |
 | [A Case of the Mondays](./practice/sql/a-case-of-the-mondays) | SQL | Hard | 2026-11-06 |
 | [Long After Launch](./practice/sql/long-after-launch) | SQL | Medium | 2026-11-06 |
