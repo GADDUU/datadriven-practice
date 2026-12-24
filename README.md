@@ -224,7 +224,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Deployments per Environment](./practice/sql/deployments-per-environment) | SQL | Easy | 2026-11-07 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-11-06 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-11-06 |
-| [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-11-06 |
+| [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-11-06 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-11-06 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-11-06 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2026-11-06 |
