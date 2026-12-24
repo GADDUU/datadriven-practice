@@ -171,7 +171,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-11-10 |
 | [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-11-10 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-11-10 |
-| [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-11-10 |
+| [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-11-10 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-11-10 |
 | [Messages Containing Keyword](./practice/sql/messages-containing-keyword) | SQL | Easy | 2026-11-10 |
 | [The Ones Who Hold Attention](./practice/sql/the-ones-who-hold-attention) | SQL | Easy | 2026-11-10 |
