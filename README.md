@@ -294,7 +294,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-11-04 |
 | [Either Side of Sunday](./practice/sql/either-side-of-sunday) | SQL | Easy | 2026-11-04 |
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-11-04 |
-| [February 2024 Signups](./practice/sql/february-year-2-signups) | SQL | Medium | 2026-11-04 |
+| [The Winter Guests](./practice/sql/the-winter-guests) | SQL | Medium | 2026-11-04 |
 | [Cloud Cover](./practice/sql/cloud-cover) | SQL | Hard | 2026-11-04 |
 | [Wherever It Rings](./practice/sql/wherever-it-rings) | SQL | Easy | 2026-11-04 |
 | [Under Heavy Load](./practice/sql/under-heavy-load) | SQL | Easy | 2026-11-04 |
