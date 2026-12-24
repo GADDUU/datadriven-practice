@@ -393,7 +393,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Loud Under Load](./practice/sql/loud-under-load) | SQL | Medium | 2026-10-26 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-10-26 |
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-10-26 |
-| [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-10-25 |
+| [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-10-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-25 |
 | [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-10-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-10-25 |
