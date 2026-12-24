@@ -181,7 +181,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Runs That Never Ended](./practice/sql/the-runs-that-never-ended) | SQL | Easy | 2026-11-10 |
 | [Purchase Log](./practice/sql/purchase-log) | SQL | Medium | 2026-11-10 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-11-10 |
-| [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-11-10 |
+| [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-11-10 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-11-10 |
 | [Seek and Find](./practice/sql/seek-and-find) | SQL | Hard | 2026-11-09 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-11-09 |
