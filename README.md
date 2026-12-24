@@ -370,7 +370,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Going Once](./practice/sql/going-once) | SQL | Hard | 2026-10-28 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-10-28 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-10-28 |
-| [The Middle of the Missing](./practice/sql/the-middle-of-the-missing) | SQL | Easy | 2026-10-28 |
+| [Acceptable Losses](./practice/sql/acceptable-losses) | SQL | Easy | 2026-10-28 |
 | [Where the Money Goes](./practice/sql/where-the-money-goes) | SQL | Medium | 2026-10-28 |
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-27 |
