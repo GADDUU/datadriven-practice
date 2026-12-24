@@ -655,7 +655,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-10-01 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-10-01 |
 | [Under the Same Name](./practice/sql/under-the-same-name) | SQL | Easy | 2026-10-01 |
-| [Content Published in 2026](./practice/sql/content-published-in-year) | SQL | Medium | 2026-10-01 |
+| [The Year in Review](./practice/sql/the-year-in-review) | SQL | Medium | 2026-10-01 |
 | [Cover to Cover](./practice/sql/cover-to-cover) | SQL | Easy | 2026-10-01 |
 | [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-10-01 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-10-01 |
