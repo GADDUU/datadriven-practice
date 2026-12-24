@@ -279,7 +279,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
 | [Satisfaction by Platform](./practice/sql/satisfaction-by-platform) | SQL | Hard | 2026-11-05 |
 | [The Breaking Years](./practice/sql/the-breaking-years) | SQL | Medium | 2026-11-05 |
-| [Services With Most Error Occurrences](./practice/sql/services-with-most-error-occurrences) | SQL | Medium | 2026-11-05 |
+| [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-11-05 |
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-11-05 |
 | [The Company They Keep](./practice/sql/the-company-they-keep) | SQL | Hard | 2026-11-05 |
