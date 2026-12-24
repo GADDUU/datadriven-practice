@@ -283,7 +283,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Missing Email for Non-Active Users](./practice/sql/missing-email-for-non-active-users) | SQL | Medium | 2026-11-05 |
 | [Top of the Bill](./practice/sql/top-of-the-bill) | SQL | Hard | 2026-11-05 |
 | [The Company They Keep](./practice/sql/the-company-they-keep) | SQL | Hard | 2026-11-05 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-11-05 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-11-05 |
 | [The Campaign Trail](./practice/sql/the-campaign-trail) | SQL | Easy | 2026-11-05 |
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-11-05 |
 | [Even-ID February Signups](./practice/sql/even-id-february-signups) | SQL | Easy | 2026-11-05 |
