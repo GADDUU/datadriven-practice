@@ -464,7 +464,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-10-22 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
 | [Where the Heat Pools](./practice/sql/where-the-heat-pools) | SQL | Medium | 2026-10-21 |
-| [Flag Check](./practice/sql/flag-check) | SQL | Easy | 2026-10-21 |
+| [Who Left This On](./practice/sql/who-left-this-on) | SQL | Easy | 2026-10-21 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-10-21 |
 | [The Back Catalog](./practice/sql/the-back-catalog) | SQL | Easy | 2026-10-21 |
 | [Tables With Most DQ Failures](./practice/sql/tables-with-most-dq-failures) | SQL | Easy | 2026-10-21 |
