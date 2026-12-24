@@ -155,7 +155,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-11-10 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-11-10 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-11-10 |
-| [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-11-10 |
+| [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-11-10 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-11-10 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-11-10 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-11-10 |
