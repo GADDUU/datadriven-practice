@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-12-17 |
 | [When Regulars Go Quiet](./practice/sql/when-regulars-go-quiet) | SQL | Medium | 2026-12-17 |
 | [The Quiet Outlier](./practice/sql/the-quiet-outlier) | SQL | Easy | 2026-12-17 |
-| [Cheapest Line for Network-Heavy Teams](./practice/sql/cheapest-line-for-network-heavy-teams) | SQL | Easy | 2026-12-17 |
+| [The Price of Connection](./practice/sql/the-price-of-connection) | SQL | Easy | 2026-12-17 |
 | [Peak Concurrent Batch Jobs](./practice/sql/peak-concurrent-batch-jobs) | SQL | Medium | 2026-12-17 |
 | [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-12-17 |
 | [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-12-17 |
