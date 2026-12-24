@@ -424,7 +424,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-10-23 |
 | [Presence vs. Participation](./practice/sql/presence-vs-participation) | SQL | Medium | 2026-10-23 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-10-23 |
-| [Metric Value Quarter Complement](./practice/sql/metric-value-quarter-complement) | SQL | Medium | 2026-10-23 |
+| [The Year in People](./practice/sql/the-year-in-people) | SQL | Medium | 2026-10-23 |
 | [Cost Efficiency Ratio](./practice/sql/cost-efficiency-ratio) | SQL | Hard | 2026-10-23 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-10-23 |
 | [New Terms Apply](./practice/sql/new-terms-apply) | SQL | Hard | 2026-10-23 |
