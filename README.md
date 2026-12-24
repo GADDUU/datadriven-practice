@@ -484,7 +484,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Searches by Users With Email](./practice/sql/searches-by-users-with-email) | SQL | Medium | 2026-10-21 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-10-21 |
 | [Department Spend Gap](./practice/sql/department-spend-gap) | SQL | Medium | 2026-10-21 |
-| [Session Pulse](./practice/sql/session-pulse) | SQL | Medium | 2026-10-21 |
+| [The Ones Who Stay](./practice/sql/the-ones-who-stay) | SQL | Medium | 2026-10-21 |
 | [Where the Talking Stops](./practice/sql/where-the-talking-stops) | SQL | Medium | 2026-10-21 |
 | [Pride of Place](./practice/sql/pride-of-place) | SQL | Medium | 2026-10-21 |
 | [The Last Migration](./practice/sql/the-last-migration) | SQL | Easy | 2026-10-21 |
