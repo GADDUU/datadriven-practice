@@ -395,7 +395,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Storage Node Lookup](./practice/sql/storage-node-lookup) | SQL | Medium | 2026-10-26 |
 | [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-10-25 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-25 |
-| [Top Device by Sessions](./practice/sql/top-device-by-sessions) | SQL | Medium | 2026-10-25 |
+| [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-10-25 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-10-25 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-10-25 |
 | [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-10-25 |
