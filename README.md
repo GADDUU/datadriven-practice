@@ -254,7 +254,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The One That Flew](./practice/sql/the-one-that-flew) | SQL | Hard | 2026-11-06 |
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-11-06 |
 | [The Final Cut](./practice/sql/the-final-cut) | SQL | Easy | 2026-11-05 |
-| [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-11-05 |
+| [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-11-05 |
 | [An Unlikely Audience](./practice/sql/an-unlikely-audience) | SQL | Easy | 2026-11-05 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-11-05 |
 | [Cleared for Launch](./practice/sql/cleared-for-launch) | SQL | Easy | 2026-11-05 |
