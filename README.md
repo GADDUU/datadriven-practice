@@ -119,7 +119,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Table Manners](./practice/sql/table-manners) | SQL | Medium | 2026-11-12 |
 | [The Loudest Rooms](./practice/sql/the-loudest-rooms) | SQL | Medium | 2026-11-12 |
 | [The Ones We Watch](./practice/sql/the-ones-we-watch) | SQL | Medium | 2026-11-12 |
-| [Peak Non-Converting Month](./practice/sql/peak-non-converting-month) | SQL | Hard | 2026-11-12 |
+| [Nothing in the Bag](./practice/sql/nothing-in-the-bag) | SQL | Hard | 2026-11-12 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-12 |
 | [A Cloud for All Seasons](./practice/sql/a-cloud-for-all-seasons) | SQL | Medium | 2026-11-11 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-11-11 |
