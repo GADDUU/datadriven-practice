@@ -500,7 +500,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Still Thinking of You](./practice/sql/still-thinking-of-you) | SQL | Medium | 2026-10-20 |
 | [Users With API Errors](./practice/sql/users-with-api-errors) | SQL | Easy | 2026-10-20 |
 | [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-10-20 |
-| [Unmatched Categories](./practice/sql/unmatched-categories) | SQL | Medium | 2026-10-20 |
+| [The Empty Shelves](./practice/sql/the-empty-shelves) | SQL | Medium | 2026-10-20 |
 | [Where Trouble Gathers](./practice/sql/where-trouble-gathers) | SQL | Medium | 2026-10-20 |
 | [Dead Air](./practice/sql/dead-air) | SQL | Easy | 2026-10-20 |
 | [Back From Retraining](./practice/sql/back-from-retraining) | SQL | Medium | 2026-10-20 |
