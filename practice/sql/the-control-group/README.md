@@ -1,8 +1,8 @@
-# Users Outperforming Control
+# The Control Group
 
-*Treatment beat control. For these users.*
+*Some guinea pigs came out ahead*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/users_outperforming_control)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_control_group)
 
 ## How it went
 
