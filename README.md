@@ -236,7 +236,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Month With Fewest Deploys](./practice/sql/month-with-fewest-deploys) | SQL | Medium | 2026-11-06 |
 | [Creative Differences](./practice/sql/creative-differences) | SQL | Hard | 2026-11-06 |
 | [Most Common Monday Outcome](./practice/sql/most-common-monday-outcome) | SQL | Hard | 2026-11-06 |
-| [Disabled-Flag Share by Owner](./practice/sql/disabled-flag-share-by-owner) | SQL | Medium | 2026-11-06 |
+| [Long After Launch](./practice/sql/long-after-launch) | SQL | Medium | 2026-11-06 |
 | [Past the Expiry Date](./practice/sql/past-the-expiry-date) | SQL | Medium | 2026-11-06 |
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-06 |
 | [Captive Audience](./practice/sql/captive-audience) | SQL | Medium | 2026-11-06 |
