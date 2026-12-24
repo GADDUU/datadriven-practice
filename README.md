@@ -540,7 +540,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Nobody Was Watching](./practice/sql/nobody-was-watching) | SQL | Easy | 2026-10-18 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-18 |
 | [Too Many Heartbeats](./practice/sql/too-many-heartbeats) | SQL | Easy | 2026-10-18 |
-| [The Weight of Between](./practice/sql/the-weight-of-between) | SQL | Medium | 2026-10-18 |
+| [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-10-18 |
 | [Past Its Prime](./practice/sql/past-its-prime) | SQL | Medium | 2026-10-18 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-10-18 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-10-18 |
