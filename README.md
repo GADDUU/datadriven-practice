@@ -190,7 +190,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Ad Campaigns by Revenue](./practice/sql/top-ad-campaigns-by-revenue) | SQL | Easy | 2026-11-09 |
 | [Bargain Bin](./practice/sql/bargain-bin) | SQL | Easy | 2026-11-09 |
 | [Platform Check](./practice/sql/platform-check) | SQL | Medium | 2026-11-09 |
-| [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-11-09 |
+| [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-11-09 |
 | [Not From Around Here](./practice/sql/not-from-around-here) | SQL | Easy | 2026-11-09 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-11-09 |
 | [Most Frequent Error Types](./practice/sql/most-frequent-error-types) | SQL | Easy | 2026-11-08 |
