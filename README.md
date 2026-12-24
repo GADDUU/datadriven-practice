@@ -214,7 +214,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Miles Between Desks](./practice/sql/miles-between-desks) | SQL | Easy | 2026-11-07 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-11-07 |
 | [The Fast Lane](./practice/sql/the-fast-lane) | SQL | Medium | 2026-11-07 |
-| [The Vanishing Rows](./practice/sql/the-vanishing-rows) | SQL | Easy | 2026-11-07 |
+| [The Unseen Audience](./practice/sql/the-unseen-audience) | SQL | Easy | 2026-11-07 |
 | [Strangers to the Register](./practice/sql/strangers-to-the-register) | SQL | Easy | 2026-11-07 |
 | [No Gaps](./practice/sql/no-gaps) | SQL | Easy | 2026-11-07 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-11-07 |
