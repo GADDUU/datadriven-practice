@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-11-10 |
 | [Average Rating by Category](./practice/sql/average-rating-by-category) | SQL | Medium | 2026-11-10 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-11-10 |
-| [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-11-10 |
+| [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-11-10 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-11-10 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-11-10 |
 | [Early Murmurs](./practice/sql/early-murmurs) | SQL | Easy | 2026-11-10 |
