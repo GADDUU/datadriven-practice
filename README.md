@@ -109,7 +109,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Never Been Sold](./practice/sql/never-been-sold) | SQL | Easy | 2026-11-13 |
 | [When It Rains](./practice/sql/when-it-rains) | SQL | Hard | 2026-11-13 |
 | [Best in Show](./practice/sql/best-in-show) | SQL | Medium | 2026-11-13 |
-| [Spending Tiers](./practice/sql/spending-tiers) | SQL | Medium | 2026-11-13 |
+| [The Usual Spenders](./practice/sql/the-usual-spenders) | SQL | Medium | 2026-11-13 |
 | [Under the Line](./practice/sql/under-the-line) | SQL | Hard | 2026-11-13 |
 | [The Weak Link](./practice/sql/the-weak-link) | SQL | Hard | 2026-11-13 |
 | [Heavy Delivery](./practice/sql/heavy-delivery) | SQL | Easy | 2026-11-13 |
