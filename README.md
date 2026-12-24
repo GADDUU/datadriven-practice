@@ -473,7 +473,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Ones That Finish](./practice/sql/the-ones-that-finish) | SQL | Medium | 2026-10-21 |
 | [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-10-21 |
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-10-21 |
-| [Multi-Host Regions by Node Type](./practice/sql/multi-host-regions-by-node-type) | SQL | Medium | 2026-10-21 |
+| [Hello My Name Is](./practice/sql/hello-my-name-is) | SQL | Medium | 2026-10-21 |
 | [The Three O'Clock Callers](./practice/sql/the-three-o-clock-callers) | SQL | Medium | 2026-10-21 |
 | [The Usual Reviewers](./practice/sql/the-usual-reviewers) | SQL | Hard | 2026-10-21 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-10-21 |
