@@ -146,7 +146,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Low Throughput Pipelines](./practice/sql/low-throughput-pipelines) | SQL | Medium | 2026-11-10 |
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2026-11-10 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-11-10 |
-| [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-11-10 |
+| [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-11-10 |
 | [Pipeline Completion Rate](./practice/sql/pipeline-completion-rate) | SQL | Medium | 2026-11-10 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-11-10 |
 | [Where the Money Pools](./practice/sql/where-the-money-pools) | SQL | Easy | 2026-11-10 |
