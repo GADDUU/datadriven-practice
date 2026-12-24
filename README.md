@@ -303,7 +303,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Net Lines](./practice/sql/net-lines) | SQL | Easy | 2026-11-04 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-04 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
-| [Impressions by Search Keyword](./practice/sql/impressions-by-search-keyword) | SQL | Medium | 2026-11-03 |
+| [The Searching Kind](./practice/sql/the-searching-kind) | SQL | Medium | 2026-11-03 |
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Hard | 2026-11-03 |
 | [Split Metric Sums](./practice/sql/split-metric-sums) | SQL | Medium | 2026-11-03 |
 | [Strangers and Regulars](./practice/sql/strangers-and-regulars) | SQL | Easy | 2026-11-03 |
