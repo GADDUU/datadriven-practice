@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
 | [Where the Heat Gathers](./practice/sql/where-the-heat-gathers) | SQL | Easy | 2026-11-22 |
-| [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-11-22 |
+| [Before the Books Close](./practice/sql/before-the-books-close) | SQL | Easy | 2026-11-22 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-11-22 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-11-22 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-11-22 |
