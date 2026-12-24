@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Off the Charts](./practice/sql/off-the-charts) | SQL | Easy | 2026-11-22 |
 | [The Provinces](./practice/sql/the-provinces) | SQL | Easy | 2026-11-22 |
 | [Before They Walk](./practice/sql/before-they-walk) | SQL | Medium | 2026-11-21 |
-| [Top 10 Slowest Endpoints](./practice/sql/top-10-slowest-endpoints) | SQL | Medium | 2026-11-20 |
+| [Please Hold](./practice/sql/please-hold) | SQL | Medium | 2026-11-20 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Hard | 2026-11-19 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-11-19 |
 | [Above the Curve](./practice/sql/above-the-curve) | SQL | Medium | 2026-11-19 |
