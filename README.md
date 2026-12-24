@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Top Repos by Commit Volume](./practice/sql/top-repos-by-commit-volume) | SQL | Medium | 2026-12-18 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-18 |
 | [Talking Back](./practice/sql/talking-back) | SQL | Medium | 2026-12-18 |
-| [Best Accuracy to Training Time Ratio](./practice/sql/best-accuracy-to-training-time-ratio) | SQL | Hard | 2026-12-17 |
+| [Summer School](./practice/sql/summer-school) | SQL | Hard | 2026-12-17 |
 | [The Ghost Majority](./practice/sql/the-ghost-majority) | SQL | Medium | 2026-12-17 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-17 |
 | [The Slow Build](./practice/sql/the-slow-build) | SQL | Medium | 2026-12-17 |
