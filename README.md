@@ -73,7 +73,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Under Observation](./practice/sql/under-observation) | SQL | Medium | 2026-11-24 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-11-23 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
-| [Top Regions by High CPU Nodes](./practice/sql/top-regions-by-high-cpu-nodes) | SQL | Easy | 2026-11-22 |
+| [Where the Heat Gathers](./practice/sql/where-the-heat-gathers) | SQL | Easy | 2026-11-22 |
 | [The Vote Tally](./practice/sql/the-vote-tally) | SQL | Easy | 2026-11-22 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-11-22 |
 | [Fame at the Register](./practice/sql/fame-at-the-register) | SQL | Medium | 2026-11-22 |
