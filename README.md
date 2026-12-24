@@ -241,7 +241,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Before the Freeze](./practice/sql/before-the-freeze) | SQL | Medium | 2026-11-06 |
 | [Unclicked Searches by Campaign](./practice/sql/unclicked-searches-by-campaign) | SQL | Medium | 2026-11-06 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-11-06 |
-| [Friday Spending Analysis](./practice/sql/friday-spending-analysis) | SQL | Hard | 2026-11-06 |
+| [Cold Hard Fridays](./practice/sql/cold-hard-fridays) | SQL | Hard | 2026-11-06 |
 | [Back at the Store](./practice/sql/back-at-the-store) | SQL | Easy | 2026-11-06 |
 | [The First Door](./practice/sql/the-first-door) | SQL | Medium | 2026-11-06 |
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-11-06 |
