@@ -1,6 +1,6 @@
 # Accounted For
 
-*Every impression is a face in the crowd; some we can name, the rest are strangers. Measure the gap, campaign by campaign.*
+*Strangers made our ads look good*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/accounted_for)
 
