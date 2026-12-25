@@ -1,6 +1,6 @@
 # The Upgrade Divide
 
-*The install numbers don't match the hype.*
+*Age is just a version number*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_upgrade_divide)
 
