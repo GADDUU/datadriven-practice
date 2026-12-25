@@ -1,6 +1,6 @@
 # Where the Money Goes
 
-*Every provider has one service quietly eating the budget. Find it.*
+*Each cloud has one expensive habit*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/where_the_money_goes)
 
