@@ -1,6 +1,6 @@
 # Bookends of the Week
 
-*Every week has two edges. Weigh what lands on each.*
+*Monday opens the wallet Sunday empties*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/bookends_of_the_week)
 
