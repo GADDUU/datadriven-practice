@@ -1,6 +1,6 @@
 # The Revenue Cliff
 
-*Revenue was climbing. Then it wasn't. Spot the drop.*
+*Last month was the good one*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/the_revenue_cliff)
 
