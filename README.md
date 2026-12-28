@@ -273,7 +273,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-11-05 |
 | [Rich Enough to Be Seen](./practice/sql/rich-enough-to-be-seen) | SQL | Medium | 2026-11-05 |
 | [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-05 |
-| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Easy | 2026-11-05 |
+| [Bought and Kept](./practice/sql/bought-and-kept) | SQL | Medium | 2026-11-05 |
 | [The Smartest Machines](./practice/sql/the-smartest-machines) | SQL | Medium | 2026-11-05 |
 | [Still Reading](./practice/sql/still-reading) | SQL | Hard | 2026-11-05 |
 | [Almost Top Dollar](./practice/sql/almost-top-dollar) | SQL | Easy | 2026-11-05 |
