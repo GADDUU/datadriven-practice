@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Yesterday's Crown](./practice/sql/yesterday-s-crown) | SQL | Hard | 2026-12-22 |
 | [Under Their Wing](./practice/sql/under-their-wing) | SQL | Hard | 2026-12-22 |
 | [Just Looking](./practice/sql/just-looking) | SQL | Easy | 2026-12-21 |
-| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-20 |
+| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Hard | 2026-12-20 |
 | [Gone by February](./practice/sql/gone-by-february) | SQL | Medium | 2026-12-18 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-18 |
 | [The Revenue Cliff](./practice/sql/the-revenue-cliff) | SQL | Hard | 2026-12-18 |
