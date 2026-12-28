@@ -664,7 +664,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [Leaving So Soon](./practice/sql/leaving-so-soon) | SQL | Easy | 2026-10-01 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-10-01 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-10-01 |
-| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-10-01 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Medium | 2026-10-01 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-10-01 |
 | [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-10-01 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-10-01 |
