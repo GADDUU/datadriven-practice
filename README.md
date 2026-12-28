@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 | [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-12-22 |
 | [Half the Crowd](./practice/sql/half-the-crowd) | SQL | Easy | 2026-12-22 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-12-22 |
-| [The Holdouts](./practice/sql/the-holdouts) | SQL | Easy | 2026-12-22 |
+| [The Holdouts](./practice/sql/the-holdouts) | SQL | Medium | 2026-12-22 |
 | [Once Is Enough](./practice/sql/once-is-enough) | SQL | Easy | 2026-12-22 |
 | [Playing Favorites](./practice/sql/playing-favorites) | SQL | Easy | 2026-12-22 |
 | [Best in Class](./practice/sql/best-in-class) | SQL | Easy | 2026-12-22 |
