@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/gadduu), committed here as
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Easy | 2026-12-22 |
+| [The Notification That Paid Off](./practice/sql/the-notification-that-paid-off) | SQL | Medium | 2026-12-22 |
 | [Half the Crowd](./practice/sql/half-the-crowd) | SQL | Easy | 2026-12-22 |
 | [The Six Figure Club](./practice/sql/the-six-figure-club) | SQL | Easy | 2026-12-22 |
 | [The Holdouts](./practice/sql/the-holdouts) | SQL | Medium | 2026-12-22 |
